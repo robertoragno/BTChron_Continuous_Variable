@@ -31,7 +31,11 @@ print(tapply(!zero$slope_cov90, zero$model, mean))
 # (sorted, so the figure rows run from the smallest setting to the largest)
 core <- r[r$sweep == "core" & r$slope_condition == "random", ]
 core <- core[order(core$N), ]
-factor.sweep <- r[r$sweep == "factor", ]
+# The factor sweep repeats the reference setting (overlap 0.5, assign_p 0.2,
+# N = 200), which the core already has. Drop the repeat and use the core
+# datasets with N = 200 instead, as in Case 2.
+factor.sweep <- r[r$sweep == "factor" & !(r$overlap == 0.5 & r$assign_p == 0.2), ]
+factor.sweep <- rbind(factor.sweep, core[core$N == 200, ])
 overlap.sweep <- factor.sweep[factor.sweep$assign_p == 0.5, ]
 overlap.sweep <- overlap.sweep[order(overlap.sweep$overlap), ]
 assign.sweep <- factor.sweep[factor.sweep$overlap == 0.5, ]

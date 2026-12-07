@@ -18,6 +18,11 @@ r$model <- ifelse(r$model == "midpoint", "Midpoint / Median", "Full distribution
 fig.dir <- here("Simulations", "time_as_response", "Case4_MergedPhases", "figures")
 dir.create(file.path(fig.dir, "checks"), showWarnings = FALSE, recursive = TRUE)
 
+# The merge sweep repeats the reference setting (up to 3 phases, N = 200), which
+# the core already has. Drop the repeat and use the core datasets with N = 200
+# instead, as in Case 2.
+r <- r[!(r$sweep == "merge" & r$merge_max == 3), ]
+
 cat("fits:", nrow(r), "| R-hat above 1.01:", sum(r$max_rhat > 1.01),
     "| with a divergent transition:", sum(r$n_divergent > 0), "\n")
 
@@ -43,7 +48,7 @@ print(tapply(!zero$slope_cov90, zero$model, mean))
 # (sorted, so the figure rows run from the smallest setting to the largest)
 core <- r[r$sweep == "core" & r$slope_condition == "random", ]
 core <- core[order(core$N), ]
-merge.sweep <- r[r$sweep == "merge", ]
+merge.sweep <- rbind(r[r$sweep == "merge", ], core[core$N == 200, ])
 merge.sweep <- merge.sweep[order(merge.sweep$merge_max), ]
 sets <- rbind(data.frame(core, figure = "recovery_summary", level = ifelse(core$converged, "converged", "not converged")),
               data.frame(core, figure = "checks/recovery_by_n", level = paste("N =", core$N)),

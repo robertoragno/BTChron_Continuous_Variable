@@ -30,7 +30,7 @@ PROP_REF        <- 0.5
 GROWTH_RATIO    <- 4    # finds 4 times denser at the end of the period
 # Are coarsely dated finds more common early than late? 0 = no, 1 = yes
 # The proportion is the same, what changes is the position of coarse samples in the timeline
-PRECISION_TREND <- 0.6 # (80% of coarse samples in the first 20% of the period)
+PRECISION_TREND <- 0.6 # chance of being coarsely dated falls from 80% at the start to 20% at the end
 N_REP           <- 200  # datasets per setting
 OUTPUT_CSV      <- Sys.getenv("DESIGN_CASE2_OUT",
                               here("Simulations", "time_as_predictor", "Case2_Typochronology",

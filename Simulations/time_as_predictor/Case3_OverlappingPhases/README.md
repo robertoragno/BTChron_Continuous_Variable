@@ -46,6 +46,11 @@ The design (`scripts/01_design.R`), 100 datasets per setting, 1500 in total:
 | core | dataset size 50, 100, 200, 500; slope random or zero; at overlap 0.5, assign_p 0.2 |
 | factor | overlap 0, 0.25, 0.5 crossed with assign_p 0.5, 0.35, 0.2; at N = 200 |
 
+The sweep also simulates the reference setting (overlap 0.5, assign_p 0.2, N = 200), which the core
+already has. Since 17 Nov 2026 `03_recovery_plots.R` drops this repeat and reads the sweep
+against the core datasets with N = 200, as in Case 2, so the results use 1400
+datasets (2800 fits).
+
 assign_p does nothing without overlap, so overlap 0 appears once.
 
 ## Feeding the models
@@ -65,32 +70,32 @@ Recovery study rerun on 2026-10-01 with the shared model; the numbers match the
 September run within sampling noise.
 
 Overlap does not flatten the midpoint slope. With plain least squares the
-midpoint slope ratio stays between 0.994 and 1.002 at every overlap and
-assign_p (`scripts/checks/00_check.R`). A low assign_p shifts the dates a phase
+midpoint slope ratio stays between 0.991 and 0.999 at every overlap and
+assign_p (`scripts/checks/00_check.R`, median of 200 datasets per setting). A low assign_p shifts the dates a phase
 keeps by about the same number of years in every phase, which moves the
 intercept, not the slope.
 
-The midpoint model overestimates sigma (by 0.42 to 0.75): its 90% interval
-contains the true sigma in 30-53% of datasets. The full-distribution model does
-better (73-94%), slightly underestimating sigma with large overlap.
+Across the sweep settings (N = 200) the midpoint model overestimates sigma (by
+0.31 to 0.52): its 90% interval contains the true sigma in 36-56% of datasets.
+The full-distribution model does better (72-94%), slightly underestimating sigma
+when phases overlap (by up to 0.16).
 
 The full-distribution model flattens the slope instead. At assign_p 0.5 the
-slope ratio is 1.00 without overlap, 0.97 at overlap 0.25 and 0.91 at 0.5, and
-slope coverage drops to 0.51. The midpoint stays at 0.99. The cause is the shape
+slope ratio is 1.00 without overlap, 0.99 at overlap 0.25 and 0.94 at 0.5, and
+slope coverage drops from 0.92 to 0.65. The midpoint stays at 0.98-1.00. The cause is the shape
 of the window. Inside a stretched window the true dates are not flat: the shared
 strips hold about half as many as the phase's own span, since the other half go
 to the neighbouring phase. The midpoint only uses the centre, which does not
 move. The full-distribution model uses the whole (wrong) flat shape. Given the
-true shape instead, its slope ratio went from 0.945 to 0.999 (one-off test at
-overlap 0.5, assign_p 0.5, 2026-09-15). The size of the effect depends on how
+true shape instead, its slope ratio went from 0.95 to 1.00 and coverage from 0.71
+to 0.90 (`scripts/checks/01_check_window_shape.R`, 100 core datasets with N = 500
+at overlap 0.5, assign_p 0.2). The size of the effect depends on how
 far the windows are stretched, which is a choice of this simulation.
 
-With no real trend, the 90% interval excludes zero in 13% of datasets for both
+With no real trend, the 90% interval excludes zero in 12% of datasets for both
 models, against 10% expected.
 
-One dataset (1295) did not converge: one of its phases covers 99.5% of the
-period, so the data cannot tell a rising trend from a falling one (see Case 4,
-where this is more common).
+All fits converge (R-hat at most 1.02).
 
 An earlier version cut the first and last windows at the period edges. That
 inflated the midpoint slope (ratio about 1.07 at overlap 0.5) and was dropped.

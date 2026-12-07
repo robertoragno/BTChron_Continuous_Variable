@@ -49,6 +49,12 @@ The design (`scripts/01_design.R`), 100 datasets per setting, 1600 in total:
 | factor | lab error 15, 30, 50 crossed with window; N = 200 |
 | deposition | samples 4 times denser at the end, both windows |
 
+The factor sweep also simulates lab error 30 on the plateau at N = 200, which is
+the reference setting the core already has. Since 17 Nov 2026 `04_recovery_plots.R`
+drops this repeat (100 datasets) and reads the sweep against the core datasets
+with N = 200, as in Case 2. The results below use 1300 datasets (3900 fits), plus
+the 200 deposition datasets (600 fits) for the deposition check.
+
 Limitation: curve error is drawn independently for each date. In reality one
 IntCal20 error moves neighbouring dates together, and no model here can absorb that.
 
@@ -72,18 +78,27 @@ widest calibrated date over both windows and all lab errors) so no date is cut.
 ## Results
 
 Recovery study rerun on 2026-10-01 with the shared model (it matches the
-2026-09-08 run within sampling noise), uniform deposition only. The plateau column pools
-the dataset size sweep (lab error 30, N 50 to 500, including datasets with no
-true slope) with the lab error sweep (N 200, lab error 15, 30 and 50). The steep
-column is the lab error sweep only. On the lab error sweep alone the plateau
-slope ratios are 1.06, 0.82 and 0.95 (second table below), so the comparison
-holds on matched datasets.
+2026-09-08 run within sampling noise), uniform deposition only. Summaries
+recomputed on 17 Nov 2026 without the repeated reference setting.
+
+Headline, as in the other cases: the core datasets with a real slope (plateau,
+lab error 30, N 50 to 500, 400 datasets).
+
+| Model | Slope ratio | Coverage | σ bias |
+|---|---|---|---|
+| Midpoint | 1.16 | 0.78 | +0.42 |
+| Calibrated median | 0.83 | 0.66 | +0.38 |
+| Full distribution | 0.97 | 0.83 | -0.04 |
+
+The steep section is not in the core. Plateau against steep section on matched
+datasets, the lab error sweep (N 200, lab error 15, 30 and 50, 300 datasets per
+window; on the plateau, lab error 30 comes from the core):
 
 | Model | Plateau: slope ratio | coverage | σ bias | Steep: slope ratio | coverage | σ bias |
 |---|---|---|---|---|---|---|
-| Midpoint | 1.11 | 0.82 | +0.28 | 0.80 | 0.43 | +0.14 |
-| Calibrated median | 0.82 | 0.72 | +0.26 | 0.82 | 0.47 | +0.14 |
-| Full distribution | 0.96 | 0.84 | -0.03 | 0.83 | 0.49 | +0.01 |
+| Midpoint | 1.05 | 0.82 | +0.49 | 0.80 | 0.44 | +0.14 |
+| Calibrated median | 0.81 | 0.62 | +0.46 | 0.82 | 0.47 | +0.14 |
+| Full distribution | 0.94 | 0.80 | +0.02 | 0.83 | 0.49 | +0.01 |
 
 On the plateau the three models separate. The full-distribution model recovers the
 slope and sigma, the midpoint steepens the slope and the median flattens it. No
@@ -91,10 +106,10 @@ model reaches 0.90 coverage.
 
 Slope bias (mean error) is close to zero for every model, because true slopes lie
 on both sides of zero and flattening or steepening cancels out. That is why the
-slope ratio is reported. In typical error (RMSE, in 10⁻³ per year) the
-full-distribution model is best on the plateau: 3.47, against 3.87 for the median
-and 4.93 for the midpoint. Its 90% intervals are slightly wider than the median
-model's (8.05 against 7.75), which is what brings its coverage closer to 0.90. On
+slope ratio is reported. In typical error (RMSE, in 10⁻³ per year, core) the
+full-distribution model is best on the plateau: 3.73, against 4.41 for the median
+and 6.05 for the midpoint. Its 90% intervals are about as wide as the median
+model's (8.83 against 8.90) and much narrower than the midpoint's (13.92). On
 the steep section the three models barely differ (RMSE 3.60-3.97).
 
 On the steep section all three flatten the slope. Each calibrated date spreads
@@ -184,8 +199,9 @@ Three quick tests from the meeting of 18 Sep, on single datasets (details in
 | `figures/dataset_anatomy.png` | one dataset per window, before any fitting |
 | `figures/single_fit_comparison.png` | one dataset on the plateau, fitted on midpoints, calibrated medians and the full calibrated distributions (drawn in panel C) |
 | `figures/single_fit_comparison_steep.png` | the same for the steep section |
-| `figures/recovery_summary.png` | headline result across all datasets |
+| `figures/recovery_summary.png` | headline result, core datasets with a real slope |
 | `figures/recovery_by_lab_error.png` | recovery by lab error and window |
+| `figures/recovery_by_window.png` | plateau against steep section on the lab error sweep |
 | `figures/checks/` | calibrated dates overview, dataset size, deposition |
 
 ## Files

@@ -5,8 +5,8 @@
 # y: the 90% interval over the size of the true slope (smaller = tighter)
 # The bottom left corner is the best a method can do: accurate and tight.
 #
-# Only the pooled rows are used, one per case (two for Case 1, which behaves
-# differently on the plateau and on the steep section). The sweeps within a
+# Only the headline rows are used, one per case: the core datasets (for Case 1,
+# the plateau; the steep section is only in the lab error sweep). The sweeps within a
 # case are left out: their interval width moves with the dataset size, and the
 # Case 1 lab-error sweep mixes the two windows.
 library(here)

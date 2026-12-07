@@ -32,7 +32,13 @@ The design (`scripts/01_design.R`), 100 datasets per setting:
 ## Results
 
 Run of 2026-10-10/12: 1100 datasets, 2200 fits (midpoint and full distribution),
-none failed. Two full-distribution fits did not converge (R-hat above 1.05).
+none failed.
+
+The sweep also simulates the reference setting (up to 3 phases, N = 200), which the core
+already has. Since 17 Nov 2026 `03_recovery_plots.R` drops this repeat and reads the sweep
+against the core datasets with N = 200, as in Case 2, so the results use 1000
+datasets (2000 fits). One full-distribution fit did not converge (R-hat above 1.05; a second was in
+the dropped repeat).
 
 Core sweep, real slope, 400 datasets:
 

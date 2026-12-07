@@ -18,6 +18,11 @@ r$model <- c(midpoint = "Midpoint", median = "Calibrated median", marginal = "Fu
 r$window <- ifelse(r$window == "plateau", "Hallstatt plateau", "Steep section")
 fig.dir <- here("Simulations", "time_as_predictor", "Case1_Radiocarbon", "figures")
 
+# The lab error sweep repeats the reference setting (lab error 30 on the plateau,
+# N = 200), which the core already has. Drop the repeat and read the sweep
+# against the core datasets with N = 200, as in Case 2.
+r <- r[!(r$sweep == "factor" & r$lab_error == 30 & r$window == "Hallstatt plateau"), ]
+
 cat("fits:", nrow(r), "| R-hat above 1.01:", sum(r$max_rhat > 1.01),
     "| with a divergent transition:", sum(r$n_divergent > 0), "\n")
 
@@ -27,23 +32,30 @@ cat("false-positive rate on zero-slope datasets:\n")
 print(tapply(!zero$slope_cov90, zero$model, mean))
 
 # The groups of fits each figure compares, one row per level of the setting
-# Headline results use even deposition and a real (non-zero) slope, all sweeps,
-# one row per window. Zero-slope datasets give the false-positive rate instead.
+# Headline results use the core datasets with a real (non-zero) slope.
+# Zero-slope datasets give the false-positive rate instead.
 # (sorted, so the figure rows run from the smallest setting to the largest)
 reference <- r[r$growth_ratio == 1, ]
 core <- reference[reference$sweep == "core" & reference$slope_condition == "random", ]
 core <- core[order(core$N), ]
-lab <- reference[reference$sweep == "factor", ]
-lab <- lab[order(lab$lab_error), ]
+lab <- rbind(reference[reference$sweep == "factor", ], core[core$N == 200, ])
+lab <- lab[order(lab$window, lab$lab_error), ]
 # Deposition: even vs 4 times denser at the end, lab error 30, one figure per window
-deposition <- r[r$sweep %in% c("factor", "deposition") & r$lab_error == 30 & r$slope_condition == "random", ]
+# (even deposition on the plateau comes from the core datasets with N = 200)
+deposition <- r[(r$sweep %in% c("factor", "deposition") | (r$sweep == "core" & r$N == 200)) &
+                r$lab_error == 30 & r$slope_condition == "random", ]
 deposition <- deposition[order(deposition$growth_ratio), ]
 plateau <- deposition[deposition$window == "Hallstatt plateau", ]
 steep <- deposition[deposition$window == "Steep section", ]
-headline <- reference[reference$slope_condition == "random", ]
+# Headline: the core datasets with a real slope, as in the other cases. The core
+# is on the plateau only; the steep section is read from the lab error sweep.
+headline <- core
 sets <- rbind(data.frame(headline, figure = "recovery_summary", level = headline$window),
               data.frame(core, figure = "checks/recovery_by_n", level = paste("N =", core$N)),
-              data.frame(lab, figure = "recovery_by_lab_error", level = paste("lab error", lab$lab_error)),
+              data.frame(lab, figure = "recovery_by_lab_error",
+                         level = paste0(lab$window, ",\nlab error ", lab$lab_error)),
+              # Plateau against steep section on matched datasets: N = 200, lab error 15, 30, 50
+              data.frame(lab, figure = "recovery_by_window", level = lab$window),
               data.frame(plateau, figure = "checks/recovery_by_deposition_plateau",
                          level = paste("growth ratio", plateau$growth_ratio)),
               data.frame(steep, figure = "checks/recovery_by_deposition_steep",

@@ -35,46 +35,60 @@ setting:
 ## Results
 
 Run of 2026-10-07/10: 1400 datasets, 4200 fits (midpoint, calibrated median and
-full distribution), none failed. 166 full-distribution fits did not converge
-(R-hat above 1.05), all on the plateau: 100 with a zero slope and 66 with a weak
-trend (the trend moves the date by 16% of the window on average, against 35% for
-the converged datasets). Their results are shown separately.
+full distribution), none failed. The factor sweep also simulates lab error 30 on
+the plateau at N = 200, the reference setting the core already has. Since 17 Nov
+2026 `03_recovery_plots.R` drops this repeat and reads the sweep against the core
+datasets with N = 200, as in Case 2, so the results use 1300 datasets (3900 fits).
+158 full-distribution fits did not converge (R-hat above 1.05), all on the
+plateau: 100 with a zero slope and 58 with a weak trend (the trend moves the date
+by 15% of the window on average, against 33% for the converged plateau datasets).
+Their results are shown separately, and every summary below uses converged
+datasets only.
 
-Real slope, converged:
+Headline, as in the other cases: the core datasets with a real slope (plateau,
+lab error 30, N 50 to 500), 360 converged of 400:
 
 | | Slope ratio | Coverage | σ bias (yr) |
 |---|---|---|---|
-| Plateau, midpoint | 0.30 | 0.005 | +1.7 |
-| Plateau, calibrated median | 0.45 | 0.03 | +22 |
-| Plateau, full distribution | 0.95 | 0.89 | −1.9 |
-| Steep section, midpoint | 1.06 | 0.76 | +25.5 |
-| Steep section, calibrated median | 1.04 | 0.82 | +23.9 |
-| Steep section, full distribution | 1.00 | 0.93 | +0.1 |
+| Midpoint | 0.29 | 0.008 | −0.9 |
+| Calibrated median | 0.45 | 0.05 | +21 |
+| Full distribution | 0.94 | 0.90 | −2.6 |
 
-(Plateau: 634 datasets; steep section: 300.)
+The steep section is not in the core. Plateau against steep section on matched
+datasets, the lab error sweep (N 200, lab error 15, 30 and 50; on the plateau,
+lab error 30 comes from the core; 277 converged plateau datasets, 300 steep):
+
+| | Plateau: slope ratio | coverage | σ bias (yr) | Steep: slope ratio | coverage | σ bias (yr) |
+|---|---|---|---|---|---|---|
+| Midpoint | 0.31 | 0.00 | +3.8 | 1.06 | 0.76 | +25.5 |
+| Calibrated median | 0.44 | 0.00 | +23.0 | 1.04 | 0.82 | +23.9 |
+| Full distribution | 0.96 | 0.87 | −2.0 | 1.00 | 0.93 | +0.1 |
 
 On the plateau, point dates recover a third to a half of the slope and their
 intervals almost never contain it. On the steep section all methods recover the
 slope, but point dates overestimate σ by about 25 yr. The full distribution
 recovers the slope and σ in both windows.
 
-A larger lab error makes point dates worse (both windows together, slope ratio
-0.69, 0.64, 0.66 for the midpoint at lab error 15, 30, 50) and leaves the full
-distribution close to 1 (1.00, 0.97, 0.93).
+A larger lab error makes point dates worse on the plateau (midpoint slope ratio
+0.40, 0.29, 0.23 at lab error 15, 30, 50) and on the steep section steepens the
+midpoint slope (0.99, 1.04, 1.15). The full distribution stays close to 1 (plateau
+1.00, 0.97, 0.92; steep section 1.00, 0.99, 1.00).
 
-The 90% interval contains the true σ in 88% of datasets with the full
-distribution, 19% with the midpoint and 7% with the median. With no real trend,
-it excludes zero in 3% (full distribution), 11% (median) and 13.5% (midpoint) of
-datasets.
+On the core headline, the 90% interval contains the true σ in 90% of datasets
+with the full distribution, 29% with the midpoint and 13% with the median. With
+no real trend, it excludes zero in 3% (full distribution), 11% (median) and 13.5%
+(midpoint) of datasets.
 
-The 66 non-converged plateau datasets with a real slope give a slope ratio of
-0.60 and coverage of 0.77 with the full distribution.
+The 58 non-converged plateau datasets with a real slope give a slope ratio of
+0.59 and coverage of 0.78 with the full distribution.
 
 Every chain starts near a flat trend with σ about 100 yr. With Stan's default
 random starts, 326 fits did not converge; most had one chain trapped in a minor
 peak of the posterior. That run is in `output/archive/run_2026-10-06_random_inits/`.
 
-![Recovery, both windows](figures/recovery_summary.png)
+![Recovery, core datasets](figures/recovery_summary.png)
+
+![Plateau against steep section](figures/recovery_by_window.png)
 
 ![Recovery by lab error](figures/recovery_by_lab_error.png)
 

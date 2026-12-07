@@ -33,7 +33,12 @@ The design (`scripts/01_design.R`), 100 datasets per setting:
 ## Results
 
 Run of 2026-10-10/13: 1500 datasets, 3000 fits (midpoint and full distribution),
-none failed. Three full-distribution fits did not converge (R-hat above 1.05).
+none failed.
+
+The sweep also simulates the reference setting (overlap 0.5, assign_p 0.2, N = 200), which the core
+already has. Since 17 Nov 2026 `03_recovery_plots.R` drops this repeat and reads the sweep
+against the core datasets with N = 200, as in Case 2, so the results use 1400
+datasets (2800 fits). Three full-distribution fits did not converge (R-hat above 1.05).
 
 Core sweep, real slope, 399 converged datasets:
 
@@ -57,12 +62,12 @@ Overlap drives the result (assign_p 0.5, N = 200):
 Without overlap the full distribution recovers the trend. With overlap the flat
 window misstates where the dates fall, since the true dates thin out towards the
 edges of a stretched window, as in the time-as-predictor direction (see
-`Notes/limitations.md`). In 50 of 1100 datasets with a real slope the full
+`Notes/limitations.md`). In 44 of 1000 datasets with a real slope the full
 distribution puts σ below half its true value: when the windows are long, a
 nearly flat line with little scatter can pass through all of them.
 
-The 90% interval contains the true σ in 51% of datasets with the full
-distribution and 26% with the midpoint. With no real trend, it excludes zero in
+On the core datasets with a real slope, the 90% interval contains the true σ in
+45% of datasets with the full distribution and 36% with the midpoint. With no real trend, it excludes zero in
 10% (full distribution) and 8.5% (midpoint) of datasets.
 
 Dates of single finds (full distribution): the 90% date interval of a find is on

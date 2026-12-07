@@ -18,6 +18,11 @@ r$model <- c(midpoint = "Midpoint", median = "Calibrated median", marginal = "Fu
 r$window <- ifelse(r$window == "plateau", "Hallstatt plateau", "Steep section")
 fig.dir <- here("Simulations", "time_as_response", "Case1_Radiocarbon", "figures")
 
+# The lab error sweep repeats the reference setting (lab error 30 on the plateau,
+# N = 200), which the core already has. Drop the repeat and read the sweep
+# against the core datasets with N = 200, as in Case 2.
+r <- r[!(r$sweep == "factor" & r$lab_error == 30 & r$window == "Hallstatt plateau"), ]
+
 cat("fits:", nrow(r), "| R-hat above 1.01:", sum(r$max_rhat > 1.01),
     "| with a divergent transition:", sum(r$n_divergent > 0), "\n")
 
@@ -40,18 +45,25 @@ cat("false-positive rate on zero-slope datasets:\n")
 print(tapply(!zero$slope_cov90, zero$model, mean))
 
 # The groups of fits each figure compares, one row per level of the setting
-# Headline results: datasets with a real slope, one row per window and convergence.
+# Headline results: the core datasets with a real slope, as in the other cases,
+# one row per convergence. The core is on the plateau only; the steep section is
+# read from the lab error sweep.
 # (sorted, so the figure rows run from the smallest setting to the largest)
 core <- r[r$sweep == "core" & r$slope_condition == "random", ]
 core <- core[order(core$N), ]
-lab <- r[r$sweep == "factor", ]
-lab <- lab[order(lab$lab_error), ]
-real.slope <- r[r$slope_condition == "random", ]
+# Lab error sweep: converged datasets only, as for the headline
+lab <- rbind(r[r$sweep == "factor", ], core[core$N == 200, ])
+lab <- lab[lab$converged, ]
+lab <- lab[order(lab$window, lab$lab_error), ]
+real.slope <- core
 real.slope$level <- paste0(real.slope$window, ifelse(real.slope$converged, "", ",\nnot converged"))
 real.slope <- real.slope[order(real.slope$window, !real.slope$converged), ]
 sets <- rbind(data.frame(real.slope[, names(r)], figure = "recovery_summary", level = real.slope$level),
               data.frame(core, figure = "checks/recovery_by_n", level = paste("N =", core$N)),
-              data.frame(lab, figure = "recovery_by_lab_error", level = paste("lab error", lab$lab_error)))
+              data.frame(lab, figure = "recovery_by_lab_error",
+                         level = paste0(lab$window, ",\nlab error ", lab$lab_error)),
+              # Plateau against steep section on matched datasets: N = 200, lab error 15, 30, 50
+              data.frame(lab, figure = "recovery_by_window", level = lab$window))
 metrics <- data.frame()
 for (f in unique(sets$figure))
 {

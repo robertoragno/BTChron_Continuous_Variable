@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > Simulation recovery studies. Last update: 
-14 October 2026. 
+17 November 2026. 
 
 Further details for each case are provided in the subfolders' READMEs.
 
@@ -44,9 +44,9 @@ average.
 
 The three panels answer different questions, and a method can do well on one and
 badly on another. Time as response on the plateau is the clearest example: the
-midpoint gives the narrowest interval of the three (relative width 0.23 against
-0.59 for the full distribution) and its interval almost never contains the true
-slope (coverage 0.005). A narrow interval is only worth having where coverage is
+midpoint gives the narrowest interval of the three (relative width 0.25 against
+0.66 for the full distribution) and its interval almost never contains the true
+slope (coverage 0.008). A narrow interval is only worth having where coverage is
 close to 0.90.
 
 The same two measures, accuracy and precision, plotted against each other, one
@@ -70,11 +70,15 @@ Value = intercept + slope × date. σ in units of the measured value (true σ 0.
 
 | Case | Point dates: slope ratio / coverage / σ bias | Full distribution |
 |---|---|---|
-| 1, steep section | midpoint 0.80 / 0.44 / +0.14; median 0.82 / 0.47 / +0.14 | 0.83 / 0.49 / +0.01 |
-| 1, Hallstatt plateau | midpoint 1.11 / 0.79 / +0.45; median 0.82 / 0.64 / +0.41 | 0.96 / 0.83 / −0.02 |
+| 1, Hallstatt plateau | midpoint 1.16 / 0.78 / +0.42; median 0.83 / 0.66 / +0.38 | 0.97 / 0.83 / −0.04 |
+| 1, steep section* | midpoint 0.80 / 0.44 / +0.14; median 0.82 / 0.47 / +0.14 | 0.83 / 0.49 / +0.01 |
 | 2, typochronology | 0.97 / 0.78 / +0.13 | 0.97 / 0.83 / −0.01 |
 | 3, overlapping phases | 1.00 / 0.87 / +0.41 | 0.97 / 0.76 / −0.16 |
 | 4, merged phases | 1.03 / 0.85 / +0.60 | 1.01 / 0.85 / −0.07 |
+
+\* Every row is the core design (400 datasets with a real slope, N = 50-500, at the
+reference setting). The steep section is not in the core: its row is the lab error
+sweep (300 datasets, N = 200, lab error 15, 30, 50).
 
 - Point dates overestimate σ in every case; the full distribution recovers it
   except in Case 3.
@@ -96,11 +100,15 @@ Date = intercept + slope × value. σ in years.
 
 | Case | Point dates: slope ratio / coverage / σ bias | Full distribution |
 |---|---|---|
-| 1, Hallstatt plateau | midpoint 0.30 / 0.005 / +1.7; median 0.45 / 0.03 / +22 | 0.95 / 0.89 / −1.9 |
-| 1, steep section | midpoint 1.06 / 0.76 / +25.5; median 1.04 / 0.82 / +23.9 | 1.00 / 0.93 / +0.1 |
+| 1, Hallstatt plateau | midpoint 0.29 / 0.008 / −0.9; median 0.45 / 0.05 / +21 | 0.94 / 0.90 / −2.6 |
+| 1, steep section* | midpoint 1.06 / 0.76 / +25.5; median 1.04 / 0.82 / +23.9 | 1.00 / 0.93 / +0.1 |
 | 2, typochronology | 1.00 / 0.88 / +9 | 1.00 / 0.87 / −0.4 |
 | 3, overlapping phases | 0.92 / 0.59 / +16 | 0.91 / 0.58 / −21 |
 | 4, merged phases | 0.83 / 0.43 / +16 | 0.93 / 0.76 / −11 |
+
+\* Every row is the core design (400 datasets with a real slope, N = 50-500, at the
+reference setting). The steep section is not in the core: its row is the lab error
+sweep (300 datasets, N = 200, lab error 15, 30, 50).
 
 - On the radiocarbon plateau point dates recover a third to a half of the slope;
   the full distribution recovers it.
@@ -111,8 +119,9 @@ Date = intercept + slope × value. σ in years.
 - Dates of single finds (Cases 3-4): the trend narrows each phase window to
   60-70% of its width, and the date intervals contain the true date for 84-88%
   of finds.
-- Case 1: 166 of 1400 plateau datasets do not converge with the full
-  distribution (mostly zero or weak trends); they are excluded above.
+- Case 1: 158 of 1300 datasets do not converge with the full distribution, all
+  on the plateau (mostly zero or weak trends; 40 of the 400 core datasets with a
+  real slope); they are excluded above.
 
 ![Case 1, time as response](Simulations/time_as_response/Case1_Radiocarbon/figures/recovery_summary.png)
 
@@ -156,8 +165,8 @@ software.
 ## Open questions
 
 - Prior on σ for time as response: with long windows and few finds the fit can
-  collapse onto a nearly flat line with σ close to 0 (50 of 1100 Case 3
-  datasets). Keep the exponential prior and report it, or use one that is zero
+  collapse onto a nearly flat line with σ close to 0 (44 of 1000 Case 3
+  datasets with a real slope). Keep the exponential prior and report it, or use one that is zero
   at σ = 0 (gamma, shape 2) and refit (about a week)?
 - Case 3 core setting: assign_p 0.2 (80% of overlap finds go to the later
   phase) or 0.5 (coin flip)?

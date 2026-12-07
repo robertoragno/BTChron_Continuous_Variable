@@ -48,6 +48,11 @@ The design (`scripts/01_design.R`), 100 datasets per setting, 1100 in total:
 | core | dataset size 50, 100, 200, 500; slope random or zero; merge_max 3 |
 | merge | merge_max 2, 3, 4; at N = 200 |
 
+The sweep also simulates the reference setting (up to 3 phases, N = 200), which the core
+already has. Since 17 Nov 2026 `03_recovery_plots.R` drops this repeat and reads the sweep
+against the core datasets with N = 200, as in Case 2, so the results use 1000
+datasets (2000 fits).
+
 ## Feeding the models
 
 Both fits use the same model (`shared/models/linear_dates.stan`) and see each
@@ -63,12 +68,12 @@ it equals the midpoint.
 Recovery study rerun on 2026-10-06, with no phase longer than 60% of the period
 (see below).
 
-Both models recover the slope (slope ratio 1.01-1.05, coverage 0.82-0.90).
+Both models recover the slope (slope ratio 1.01-1.05, coverage 0.79-0.88).
 
 The midpoint model overestimates sigma, more so as broad periods get wider
-(σ bias 0.44, 0.64 and 0.87 at merge_max 2, 3 and 4). Its 90% interval
+(σ bias 0.44, 0.62 and 0.87 at merge_max 2, 3 and 4). Its 90% interval
 contains the true sigma in about a third of datasets. The full-distribution
-model recovers sigma (coverage 0.86-0.93).
+model recovers sigma (coverage 0.86-0.89).
 
 With no real trend, the 90% interval excludes zero in 10% (midpoint) and 10%
 (full distribution) of datasets, against 10% expected.

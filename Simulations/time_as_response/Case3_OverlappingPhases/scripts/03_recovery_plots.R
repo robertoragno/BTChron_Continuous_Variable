@@ -18,6 +18,11 @@ r$model <- ifelse(r$model == "midpoint", "Midpoint / Median", "Full distribution
 fig.dir <- here("Simulations", "time_as_response", "Case3_OverlappingPhases", "figures")
 dir.create(file.path(fig.dir, "checks"), showWarnings = FALSE, recursive = TRUE)
 
+# The factor sweep repeats the reference setting (overlap 0.5, assign_p 0.2,
+# N = 200), which the core already has. Drop the repeat and use the core
+# datasets with N = 200 instead, as in Case 2.
+r <- r[!(r$sweep == "factor" & r$overlap == 0.5 & r$assign_p == 0.2), ]
+
 cat("fits:", nrow(r), "| R-hat above 1.01:", sum(r$max_rhat > 1.01),
     "| with a divergent transition:", sum(r$n_divergent > 0), "\n")
 
@@ -43,7 +48,7 @@ print(tapply(!zero$slope_cov90, zero$model, mean))
 # (sorted, so the figure rows run from the smallest setting to the largest)
 core <- r[r$sweep == "core" & r$slope_condition == "random", ]
 core <- core[order(core$N), ]
-factor.sweep <- r[r$sweep == "factor", ]
+factor.sweep <- rbind(r[r$sweep == "factor", ], core[core$N == 200, ])
 overlap.sweep <- factor.sweep[factor.sweep$assign_p == 0.5, ]
 overlap.sweep <- overlap.sweep[order(overlap.sweep$overlap), ]
 assign.sweep <- factor.sweep[factor.sweep$overlap == 0.5, ]
