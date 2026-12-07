@@ -6,13 +6,13 @@ library(here)
 library(cmdstanr)
 library(parallel)
 
-source(here("Simulations", "shared", "dating", "case2_typochronology.R"))
+source(here("Simulations", "shared", "dating", "case2_independent_ranges.R"))
 
 grid.step <- 5 # Years between candidate years for the full-distribution fit
 n.workers <- 24 # Fits run at the same time
-output.file <- here("Simulations", "time_as_predictor", "Case2_Typochronology", "output", "recovery_results.csv")
+output.file <- here("Simulations", "time_as_predictor", "Case2_IndependentRanges", "output", "recovery_results.csv")
 
-design <- read.csv(here("Simulations", "time_as_predictor", "Case2_Typochronology", "data", "design.csv"))
+design <- read.csv(here("Simulations", "time_as_predictor", "Case2_IndependentRanges", "data", "design.csv"))
 model <- cmdstan_model(here("Simulations", "shared", "models", "linear_dates.stan"))
 
 # One job per dataset and method ("marginal" is the full distribution)
@@ -23,7 +23,7 @@ results <- mclapply(1:nrow(jobs), function(j)
 {
 	d <- design[jobs$row[j], ]
 	method <- jobs$method[j]
-	sim <- simulate_typo(d$N, d$intercept, d$slope, d$sigma,
+	sim <- simulate_ranges(d$N, d$intercept, d$slope, d$sigma,
 	                     prop_coarse_samples = d$prop_coarse_samples,
 	                     coarse_frac = d$coarse_frac, fine_frac = d$fine_frac,
 	                     precision_trend = d$precision_trend, growth_ratio = d$growth_ratio,

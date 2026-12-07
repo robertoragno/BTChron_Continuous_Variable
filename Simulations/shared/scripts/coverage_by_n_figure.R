@@ -8,7 +8,7 @@ library(here)
 library(ggplot2)
 
 direction <- "time_as_predictor"
-cases <- c("Case1_Radiocarbon", "Case2_Typochronology", "Case3_OverlappingPhases", "Case4_MergedPhases")
+cases <- c("Case1_Radiocarbon", "Case2_IndependentRanges", "Case3_OverlappingPhases", "Case4_MergedPhases")
 case.names <- c("Case 1, plateau", "Case 2", "Case 3", "Case 4")
 
 x <- data.frame()

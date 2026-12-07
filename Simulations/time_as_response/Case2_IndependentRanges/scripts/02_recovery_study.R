@@ -12,12 +12,12 @@ library(here)
 library(cmdstanr)
 library(parallel)
 
-source(here("Simulations", "shared", "dating", "case2_typochronology.R"))
+source(here("Simulations", "shared", "dating", "case2_independent_ranges.R"))
 
 n.workers <- 47 # Fits run at the same time
-output.file <- here("Simulations", "time_as_response", "Case2_Typochronology", "output", "recovery_results.csv")
+output.file <- here("Simulations", "time_as_response", "Case2_IndependentRanges", "output", "recovery_results.csv")
 
-design <- read.csv(here("Simulations", "time_as_response", "Case2_Typochronology", "data", "design.csv"))
+design <- read.csv(here("Simulations", "time_as_response", "Case2_IndependentRanges", "data", "design.csv"))
 model <- cmdstan_model(here("Simulations", "shared", "models", "linear_dates_response.stan"))
 
 if (length(commandArgs(trailingOnly = TRUE)) > 0 && commandArgs(trailingOnly = TRUE)[1] == "test")
@@ -36,12 +36,12 @@ results <- mclapply(1:nrow(jobs), function(j)
 	method <- jobs$method[j]
 
 	# Values first, then the true dates from the trend, then a date range for
-	# each find. The seed is set once here and not again inside simulate_typo(),
+	# each find. The seed is set once here and not again inside simulate_ranges(),
 	# so which finds are coarsely dated does not repeat the draws of x.
 	set.seed(d$seed)
 	x <- runif(d$N, d$x_min, d$x_max)
 	true.date <- rnorm(d$N, d$intercept + d$slope * x, d$sigma)
-	sim <- simulate_typo(d$N, 0, 0, 1, prop_coarse_samples = d$prop_coarse_samples,
+	sim <- simulate_ranges(d$N, 0, 0, 1, prop_coarse_samples = d$prop_coarse_samples,
 	                     coarse_frac = d$coarse_frac, fine_frac = d$fine_frac,
 	                     precision_trend = d$precision_trend,
 	                     period_start = d$period_start, period_end = d$period_end,

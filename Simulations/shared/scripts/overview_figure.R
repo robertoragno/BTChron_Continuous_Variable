@@ -4,7 +4,7 @@
 library(here)
 library(ggplot2)
 
-cases <- c("Case1_Radiocarbon", "Case2_Typochronology", "Case3_OverlappingPhases", "Case4_MergedPhases")
+cases <- c("Case1_Radiocarbon", "Case2_IndependentRanges", "Case3_OverlappingPhases", "Case4_MergedPhases")
 x <- data.frame()
 for (direction in c("time_as_predictor", "time_as_response"))
 {

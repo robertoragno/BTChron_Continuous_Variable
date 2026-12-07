@@ -14,7 +14,7 @@ library(ggplot2)
 library(patchwork)
 
 source(here("Simulations", "shared", "dating", "case1_radiocarbon.R"))
-source(here("Simulations", "shared", "dating", "case2_typochronology.R"))
+source(here("Simulations", "shared", "dating", "case2_independent_ranges.R"))
 source(here("Simulations", "shared", "dating", "case3_overlapping_phases.R"))
 source(here("Simulations", "shared", "dating", "case4_merged_phases.R"))
 
@@ -109,7 +109,7 @@ save_fig(strip1, rows1, "Case 1: Radiocarbon dating",
 
 # Case 2: independent windows, no shared scheme
 
-typo <- sort_rows(simulate_typo(N_SHOW, 8, 0.02, 2, prop_coarse_samples = 0.5, seed = 5))
+typo <- sort_rows(simulate_ranges(N_SHOW, 8, 0.02, 2, prop_coarse_samples = 0.5, seed = 5))
 
 typo$window <- ifelse(typo$Coarse, "wide date range", "narrow date range")
 

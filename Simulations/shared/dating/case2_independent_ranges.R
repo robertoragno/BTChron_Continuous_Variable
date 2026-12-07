@@ -1,5 +1,5 @@
 #' CASE 2: Archaeological finds with dating uncertainty coming from
-#' the context of deposition (example of typochronology)
+#' the context of deposition (e.g. TPQ/TAQ rules)
 #'
 #' We test the effects of finds from well-dated contexts (a short window)
 #' and finds from mixed or coarsely dated contexts (a long window).
@@ -11,7 +11,7 @@
 #' depends on how long a window is compared with the period, not on its
 #' length in years (so the results are scale-invariant).
 
-#' Function simulate_typo to simulate a single (Case 2) dataset.
+#' Function simulate_ranges to simulate a single (Case 2) dataset.
 #'
 #' @param N                    number of samples within a dataset
 #' @param intercept, slope, sigma; the simulated known trend: 
@@ -32,7 +32,7 @@
 #' @param seed                 random seed
 #' @param true_date            given true dates (time as response); if NULL
 #'                             they are drawn across the period
-simulate_typo <- function(N, intercept, slope, sigma,
+simulate_ranges <- function(N, intercept, slope, sigma,
                           prop_coarse_samples = 0.5, coarse_frac = 0.25,
                           fine_frac = 0.0625, precision_trend = 0,
                           growth_ratio = 1, period_start = 100,

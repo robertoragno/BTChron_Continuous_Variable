@@ -1,4 +1,4 @@
-# Case 2 — Typochronology, time as response
+# Case 2 — Independent date ranges, time as response
 
 The same dating situation as Case 2 time as predictor (each find has its own
 window, some narrow and some coarse), with time as the response: the date
@@ -12,7 +12,7 @@ changes with a measured value known exactly, date = intercept + slope × value.
 ## How the data is generated
 
 For each dataset (`scripts/02_recovery_study.R`, dating step in
-`shared/dating/case2_typochronology.R`):
+`shared/dating/case2_independent_ranges.R`):
 
 1. Values drawn evenly between 0 and 1000.
 2. True dates = intercept + slope × value + noise. Across the values the trend

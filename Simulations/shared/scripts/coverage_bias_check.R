@@ -11,7 +11,7 @@
 library(here)
 
 direction <- "time_as_predictor"
-cases <- c("Case1_Radiocarbon", "Case2_Typochronology", "Case3_OverlappingPhases", "Case4_MergedPhases")
+cases <- c("Case1_Radiocarbon", "Case2_IndependentRanges", "Case3_OverlappingPhases", "Case4_MergedPhases")
 model.names <- c(midpoint = "Midpoint", median = "Calibrated median", marginal = "Full distribution")
 
 out <- data.frame()

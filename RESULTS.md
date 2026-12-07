@@ -72,7 +72,7 @@ Value = intercept + slope × date. σ in units of the measured value (true σ 0.
 |---|---|---|
 | 1, Hallstatt plateau | midpoint 1.16 / 0.78 / +0.42; median 0.83 / 0.66 / +0.38 | 0.97 / 0.83 / −0.04 |
 | 1, steep section* | midpoint 0.80 / 0.44 / +0.14; median 0.82 / 0.47 / +0.14 | 0.83 / 0.49 / +0.01 |
-| 2, typochronology | 0.97 / 0.78 / +0.13 | 0.97 / 0.83 / −0.01 |
+| 2, independent ranges | 0.97 / 0.78 / +0.13 | 0.97 / 0.83 / −0.01 |
 | 3, overlapping phases | 1.00 / 0.87 / +0.41 | 0.97 / 0.76 / −0.16 |
 | 4, merged phases | 1.03 / 0.85 / +0.60 | 1.01 / 0.85 / −0.07 |
 
@@ -102,7 +102,7 @@ Date = intercept + slope × value. σ in years.
 |---|---|---|
 | 1, Hallstatt plateau | midpoint 0.29 / 0.008 / −0.9; median 0.45 / 0.05 / +21 | 0.94 / 0.90 / −2.6 |
 | 1, steep section* | midpoint 1.06 / 0.76 / +25.5; median 1.04 / 0.82 / +23.9 | 1.00 / 0.93 / +0.1 |
-| 2, typochronology | 1.00 / 0.88 / +9 | 1.00 / 0.87 / −0.4 |
+| 2, independent ranges | 1.00 / 0.88 / +9 | 1.00 / 0.87 / −0.4 |
 | 3, overlapping phases | 0.92 / 0.59 / +16 | 0.91 / 0.58 / −21 |
 | 4, merged phases | 0.83 / 0.43 / +16 | 0.93 / 0.76 / −11 |
 

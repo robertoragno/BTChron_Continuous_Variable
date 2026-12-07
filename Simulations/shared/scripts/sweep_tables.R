@@ -64,7 +64,7 @@ lab.level <- paste0(ifelse(lab$window == "plateau", "Plateau", "Steep section"),
 tables <- rbind(tables, summarise_sweep(lab, "Case 1", "Laboratory error", lab.level))
 
 # Case 2: proportion coarse, coarse width, precision trend
-x <- read_case("Case2_Typochronology")
+x <- read_case("Case2_IndependentRanges")
 reference <- x[x$sweep == "core" & x$N == 200, ]
 prop <- rbind(x[x$sweep == "prop", ], reference)
 prop <- prop[order(prop$prop_coarse_samples), ]

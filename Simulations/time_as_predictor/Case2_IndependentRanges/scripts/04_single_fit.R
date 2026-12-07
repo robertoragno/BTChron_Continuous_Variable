@@ -6,7 +6,7 @@ library(cmdstanr)
 library(ggplot2)
 library(here)
 
-source(here("Simulations", "shared", "dating", "case2_typochronology.R"))
+source(here("Simulations", "shared", "dating", "case2_independent_ranges.R"))
 
 true.intercept <- 8 # Value at year 0
 true.slope <- 0.02 # Change in value per year
@@ -17,7 +17,7 @@ pad <- 240 # Longest coarse window, 1.2 x 25% of 800 years
 grid.step <- 5 # Years between candidate years
 title <- "Case 2: one dataset, half of the finds coarsely dated"
 
-sim <- simulate_typo(n, true.intercept, true.slope, true.sigma, prop_coarse_samples = 0.5,
+sim <- simulate_ranges(n, true.intercept, true.slope, true.sigma, prop_coarse_samples = 0.5,
                      period_start = period[1], period_end = period[2], seed = 7)
 
 # The same model fitted twice. The midpoint is one candidate year with
@@ -81,5 +81,5 @@ p <- ggplot() +
 	labs(x = "Calendar year", y = "Value", title = title,
 	     subtitle = "Solid line and band: fitted trend with 95% interval. Dashed line: true trend.") +
 	theme_classic()
-ggsave(here("Simulations", "time_as_predictor", "Case2_Typochronology", "figures", "single_fit_comparison.png"),
+ggsave(here("Simulations", "time_as_predictor", "Case2_IndependentRanges", "figures", "single_fit_comparison.png"),
        p, width = 9, height = 4.5, dpi = 300)

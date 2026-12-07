@@ -1,4 +1,4 @@
-# Case 2 — Typochronology
+# Case 2 — Independent date ranges
 
 ## Contents
 - [The archaeological case](#the-archaeological-case)
@@ -10,8 +10,9 @@
 
 ## The archaeological case
 
-This is the case of datasets where samples are dated using typochronology or
-where the chronology comes from mixed information. For instance, a stratigraphic
+This is the case of datasets where each sample is dated by its own context
+(for instance with TPQ/TAQ rules), rather than by a predefined periodisation.
+The chronology can come from mixed information. For instance, a stratigraphic
 unit of a floor with pottery from the 1st to the 4th century CE. If our sample is,
 for instance, a bone, we consider its true date equally likely anywhere within
 the reported range [*].
@@ -34,7 +35,7 @@ window did not worsen (nor improve) slope recovery for either model.
 
 ## How the data is generated
 
-For each find, in `shared/dating/case2_typochronology.R`:
+For each find, in `shared/dating/case2_independent_ranges.R`:
 
 1. A 'true' simulated date in the study period. Evenly spread, or denser towards the end
    (parameter: `growth_ratio`).
@@ -152,7 +153,7 @@ Run in order: `01` → `02` → `03`, then `04`.
 
 | File | What it does |
 |---|---|
-| `shared/dating/case2_typochronology.R` | draws a true date, then a well or coarsely dated window around it |
+| `shared/dating/case2_independent_ranges.R` | draws a true date, then a well or coarsely dated window around it |
 | `scripts/01_design.R` | builds the list of datasets to simulate, `data/design.csv` |
 | `scripts/02_recovery_study.R` | fits both methods to every dataset; about 3 h on 24 workers |
 | `scripts/03_recovery_plots.R` | `output/recovery_metrics.csv`, the figures (including `checks/recovery_by_noise.png`, results split by noise ratio) and `dataset_anatomy.png` |

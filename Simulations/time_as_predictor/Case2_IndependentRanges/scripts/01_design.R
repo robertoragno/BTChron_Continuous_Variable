@@ -15,7 +15,7 @@
 library(here)
 
 # Simulating script
-source(here("Simulations", "shared", "dating", "case2_typochronology.R"))
+source(here("Simulations", "shared", "dating", "case2_independent_ranges.R"))
 
 PERIOD_START    <- 100   # Define the period of interest
 PERIOD_END      <- 900
@@ -33,7 +33,7 @@ GROWTH_RATIO    <- 4    # finds 4 times denser at the end of the period
 PRECISION_TREND <- 0.6 # chance of being coarsely dated falls from 80% at the start to 20% at the end
 N_REP           <- 200  # datasets per setting
 OUTPUT_CSV      <- Sys.getenv("DESIGN_CASE2_OUT",
-                              here("Simulations", "time_as_predictor", "Case2_Typochronology",
+                              here("Simulations", "time_as_predictor", "Case2_IndependentRanges",
                                    "data", "design.csv"))
 
 set.seed(2026)
@@ -77,7 +77,7 @@ design$time_ref_min   <- PERIOD_START - pad
 design$time_ref_range <- (PERIOD_END + pad) - design$time_ref_min
 
 # Generator checks on large simulated datasets
-check <- function(...) simulate_typo(40000, 8, 0.02, 1, ..., fine_frac = FINE_FRAC,
+check <- function(...) simulate_ranges(40000, 8, 0.02, 1, ..., fine_frac = FINE_FRAC,
                                      period_start = PERIOD_START,
                                      period_end = PERIOD_END, seed = 1)
 d <- check(prop_coarse_samples = 0.5, coarse_frac = max(COARSE_LEVELS))

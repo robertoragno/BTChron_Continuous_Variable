@@ -19,10 +19,10 @@ spreads each date across most of the window.
 
 ![Case 1: radiocarbon dating](Simulations/shared/figures/case1_dating.png)
 
-**Case 2: typochronology.** Each find has its own date range, independent of the
-others: short if the find is well dated, long if it is coarsely dated.
+**Case 2: independent date ranges.** Each find has its own date range, derived
+from its own context (e.g. TPQ/TAQ) and independent of the others: short if the find is well dated, long if it is coarsely dated.
 
-![Case 2: typochronology](Simulations/shared/figures/case2_dating.png)
+![Case 2: independent date ranges](Simulations/shared/figures/case2_dating.png)
 
 **Case 3: overlapping phases.** All finds share one phase scheme whose phases
 overlap at their edges. A find from an overlap is assigned to either phase at
@@ -59,7 +59,7 @@ BTChron_Paper_1/
 │   │   └── README.md    # the models and the metrics, explained once
 │   ├── time_as_predictor/
 │   │   ├── Case1_Radiocarbon/        # calibrated 14C dates: Hallstatt plateau vs steep section
-│   │   ├── Case2_Typochronology/     # independent typological windows ("first half of the 1st c. CE")
+│   │   ├── Case2_IndependentRanges/  # each find dated by its own context (TPQ/TAQ)
 │   │   ├── Case3_OverlappingPhases/  # ceramic phases that overlap at their edges
 │   │   └── Case4_MergedPhases/       # finds dated to a broad period spanning several phases
 │   ├── time_as_response/             # the same four cases, time as the response

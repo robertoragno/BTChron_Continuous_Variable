@@ -18,7 +18,7 @@
 # from the trend, not from a deposition rate.
 library(here)
 
-source(here("Simulations", "shared", "dating", "case2_typochronology.R"))
+source(here("Simulations", "shared", "dating", "case2_independent_ranges.R"))
 
 period <- c(100, 900)
 x.range <- c(0, 1000) # Range of the measured values
@@ -67,20 +67,20 @@ design$grid_step <- grid.step
 # Generator checks on a large dataset at the widest setting
 x <- runif(40000, x.range[1], x.range[2])
 true.date <- rnorm(40000, centre - 0.75 * period.length / 2 + 0.75 * period.length * x / 1000, 0.2 * period.length)
-d <- simulate_typo(40000, 0, 0, 1, prop_coarse_samples = 0.5, coarse_frac = 0.45, fine_frac = fine.frac,
+d <- simulate_ranges(40000, 0, 0, 1, prop_coarse_samples = 0.5, coarse_frac = 0.45, fine_frac = fine.frac,
                    period_start = period[1], period_end = period[2], true_date = true.date)
 stopifnot(all(d$True_date >= d$Start_date & d$True_date <= d$End_date),
           abs(mean(d$Coarse) - 0.5) < 0.01)
-d <- simulate_typo(40000, 0, 0, 1, precision_trend = 0.6, fine_frac = fine.frac,
+d <- simulate_ranges(40000, 0, 0, 1, precision_trend = 0.6, fine_frac = fine.frac,
                    period_start = period[1], period_end = period[2], true_date = true.date)
 early <- d$True_date < period[1] + 200
 late <- d$True_date > period[2] - 200
 stopifnot(mean(d$Coarse[early]) > mean(d$Coarse[late]) + 0.3)
 cat("generator checks ok\n")
 
-dir.create(here("Simulations", "time_as_response", "Case2_Typochronology", "data"),
+dir.create(here("Simulations", "time_as_response", "Case2_IndependentRanges", "data"),
            showWarnings = FALSE, recursive = TRUE)
-write.csv(design, here("Simulations", "time_as_response", "Case2_Typochronology", "data", "design.csv"),
+write.csv(design, here("Simulations", "time_as_response", "Case2_IndependentRanges", "data", "design.csv"),
           row.names = FALSE)
 cat("wrote", nrow(design), "datasets\n")
 print(table(design$sweep))
