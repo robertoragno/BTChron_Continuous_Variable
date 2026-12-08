@@ -261,3 +261,37 @@ rows_mix <- ggplot(dens_mix) +
 
 save_fig(NULL, rows_mix, "Different dating methods in a single dataset",
          file = "mixed_dating.png", xlim = c(0, 1000))
+
+# The four cases in one figure for the paper, panels A to D. Case 2 has no
+# dating scheme, so an empty strip keeps its rows level with Case 1. The Case 3
+# caption goes in the figure caption of the paper instead.
+
+panel1 <- (strip1 + coord_cartesian(xlim = c(-1000, -200))) /
+  (rows1 + coord_cartesian(xlim = c(-1000, -200))) +
+  plot_layout(heights = c(1, 3.2), guides = "collect")
+panel2 <- plot_spacer() / (rows2 + coord_cartesian(xlim = c(0, 1100))) +
+  plot_layout(heights = c(1, 3.2), guides = "collect")
+panel3 <- (strip3 + coord_cartesian(xlim = c(0, 1000))) /
+  (rows3 + coord_cartesian(xlim = c(0, 1000))) +
+  plot_layout(heights = c(1.8, 3.2), guides = "collect")
+panel4 <- (strip4 + coord_cartesian(xlim = c(0, 1000))) /
+  (rows4 + coord_cartesian(xlim = c(0, 1000))) +
+  plot_layout(heights = c(1, 3.2), guides = "collect")
+
+panels <- wrap_elements(panel1 & theme(legend.position = "bottom")) +
+  ggtitle("Case 1: radiocarbon dating") +
+  wrap_elements(panel2 & theme(legend.position = "bottom")) +
+  ggtitle("Case 2: independent date ranges") +
+  wrap_elements(panel3 & theme(legend.position = "bottom")) +
+  ggtitle("Case 3: overlapping phases") +
+  wrap_elements(panel4 & theme(legend.position = "bottom")) +
+  ggtitle("Case 4: abutting phases") +
+  plot_layout(ncol = 2) +
+  plot_annotation(tag_levels = "A") &
+  theme(plot.title = element_text(size = 12, face = "bold"),
+        plot.tag = element_text(size = 16, face = "bold", hjust = 1),
+        plot.tag.position = c(0.99, 0.99))
+
+ggsave(file.path(OUT_DIR, "case_dating_panels.png"), panels, width = 15, height = 13,
+       dpi = 300, bg = "white")
+cat("wrote case_dating_panels.png\n")
