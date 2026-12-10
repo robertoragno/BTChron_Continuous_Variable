@@ -1,0 +1,59 @@
+"case","sweep","level","model","n","slope_ratio","coverage","sigma_bias"
+"Case 1","Laboratory error","Plateau, lab error 15","Midpoint",100,1.14,0.79,0.35
+"Case 1","Laboratory error","Plateau, lab error 15","Calibrated median",100,0.93,0.83,0.32
+"Case 1","Laboratory error","Plateau, lab error 15","Full distribution",100,1.02,0.92,-0.04
+"Case 1","Laboratory error","Plateau, lab error 30","Midpoint",100,1.14,0.8,0.48
+"Case 1","Laboratory error","Plateau, lab error 30","Calibrated median",100,0.82,0.65,0.44
+"Case 1","Laboratory error","Plateau, lab error 30","Full distribution",100,0.97,0.79,-0.01
+"Case 1","Laboratory error","Plateau, lab error 50","Midpoint",100,0.9,0.86,0.64
+"Case 1","Laboratory error","Plateau, lab error 50","Calibrated median",100,0.69,0.38,0.61
+"Case 1","Laboratory error","Plateau, lab error 50","Full distribution",100,0.85,0.69,0.11
+"Case 1","Laboratory error","Steep section, lab error 15","Midpoint",100,0.93,0.75,0.09
+"Case 1","Laboratory error","Steep section, lab error 15","Calibrated median",100,0.93,0.74,0.09
+"Case 1","Laboratory error","Steep section, lab error 15","Full distribution",100,0.94,0.79,0
+"Case 1","Laboratory error","Steep section, lab error 30","Midpoint",100,0.81,0.35,0.11
+"Case 1","Laboratory error","Steep section, lab error 30","Calibrated median",100,0.83,0.4,0.11
+"Case 1","Laboratory error","Steep section, lab error 30","Full distribution",100,0.83,0.43,-0.02
+"Case 1","Laboratory error","Steep section, lab error 50","Midpoint",100,0.69,0.23,0.21
+"Case 1","Laboratory error","Steep section, lab error 50","Calibrated median",100,0.73,0.26,0.22
+"Case 1","Laboratory error","Steep section, lab error 50","Full distribution",100,0.73,0.26,0.05
+"Case 2","Coarsely dated","0%","Midpoint",100,0.99,0.9,0
+"Case 2","Coarsely dated","0%","Full distribution",100,0.99,0.89,-0.02
+"Case 2","Coarsely dated","25%","Midpoint",100,0.98,0.9,0.08
+"Case 2","Coarsely dated","25%","Full distribution",100,0.99,0.9,0.01
+"Case 2","Coarsely dated","50%","Midpoint",100,0.97,0.75,0.17
+"Case 2","Coarsely dated","50%","Full distribution",100,0.97,0.83,0.02
+"Case 2","Coarsely dated","75%","Midpoint",100,0.95,0.69,0.19
+"Case 2","Coarsely dated","75%","Full distribution",100,0.96,0.72,0.01
+"Case 2","Coarsely dated","100%","Midpoint",100,0.94,0.63,0.2
+"Case 2","Coarsely dated","100%","Full distribution",100,0.94,0.66,0.01
+"Case 2","Coarse range","10% of the period","Midpoint",100,1,0.9,0.05
+"Case 2","Coarse range","10% of the period","Full distribution",100,1,0.9,0.02
+"Case 2","Coarse range","25% of the period","Midpoint",100,0.97,0.75,0.17
+"Case 2","Coarse range","25% of the period","Full distribution",100,0.97,0.83,0.02
+"Case 2","Coarse range","45% of the period","Midpoint",100,0.9,0.4,0.34
+"Case 2","Coarse range","45% of the period","Full distribution",100,0.94,0.61,0
+"Case 2","Precision trend","None","Midpoint",100,0.97,0.75,0.17
+"Case 2","Precision trend","None","Full distribution",100,0.97,0.83,0.02
+"Case 2","Precision trend","80% to 20% coarse","Midpoint",100,0.96,0.72,0.09
+"Case 2","Precision trend","80% to 20% coarse","Full distribution",100,0.97,0.79,-0.03
+"Case 3","Overlap and assignment","Overlap 0","Midpoint",100,1,0.91,0.31
+"Case 3","Overlap and assignment","Overlap 0","Full distribution",100,1,0.92,0
+"Case 3","Overlap and assignment","Overlap 0.25, assignment 0.5","Midpoint",100,1,0.89,0.46
+"Case 3","Overlap and assignment","Overlap 0.25, assignment 0.5","Full distribution",100,0.99,0.84,-0.08
+"Case 3","Overlap and assignment","Overlap 0.25, assignment 0.35","Midpoint",100,1,0.93,0.42
+"Case 3","Overlap and assignment","Overlap 0.25, assignment 0.35","Full distribution",100,0.98,0.86,-0.09
+"Case 3","Overlap and assignment","Overlap 0.25, assignment 0.2","Midpoint",100,0.99,0.86,0.4
+"Case 3","Overlap and assignment","Overlap 0.25, assignment 0.2","Full distribution",100,0.98,0.81,-0.1
+"Case 3","Overlap and assignment","Overlap 0.5, assignment 0.5","Midpoint",100,0.98,0.87,0.52
+"Case 3","Overlap and assignment","Overlap 0.5, assignment 0.5","Full distribution",100,0.94,0.65,-0.15
+"Case 3","Overlap and assignment","Overlap 0.5, assignment 0.35","Midpoint",100,0.99,0.91,0.44
+"Case 3","Overlap and assignment","Overlap 0.5, assignment 0.35","Full distribution",100,0.95,0.77,-0.13
+"Case 3","Overlap and assignment","Overlap 0.5, assignment 0.2","Midpoint",100,1,0.84,0.42
+"Case 3","Overlap and assignment","Overlap 0.5, assignment 0.2","Full distribution",100,0.97,0.71,-0.16
+"Case 4","Merged phases","Up to 2","Midpoint",100,1.02,0.88,0.44
+"Case 4","Merged phases","Up to 2","Full distribution",100,1.01,0.86,-0.03
+"Case 4","Merged phases","Up to 3","Midpoint",100,1.04,0.81,0.62
+"Case 4","Merged phases","Up to 3","Full distribution",100,1.02,0.79,-0.05
+"Case 4","Merged phases","Up to 4","Midpoint",100,1.05,0.82,0.87
+"Case 4","Merged phases","Up to 4","Full distribution",100,1.02,0.87,-0.07

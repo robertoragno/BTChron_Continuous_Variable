@@ -63,11 +63,7 @@ BTChron_Paper_1/
 │   │   ├── Case3_OverlappingPhases/  # ceramic phases that overlap at their edges
 │   │   └── Case4_MergedPhases/       # finds dated to a broad period spanning several phases
 │   ├── time_as_response/             # the same four cases, time as the response
-│   └── archive/                      # earlier simulations, not part of the paper
-└── Real_Data/
-    ├── dataset_1/                     # linear case study (GINI database)
-    ├── dataset_2/                     # not yet started
-    └── dataset_3/                     # not yet started
+│   └── esm/                          # prior checks reported in the ESM
 ```
 
 Every case folder has the same layout:
@@ -92,8 +88,9 @@ CaseN_<name>/
 
 Case 1 time as predictor also has `02_figures.R` (the calibrated-date overview),
 so its later scripts are numbered one higher (`03_recovery_study.R` to
-`05_single_fit.R`), and `scripts/diagnostics/` (side investigations). Fits are written to `output/`, which is not tracked; older
-runs are in `output/archive/`.
+`05_single_fit.R`), and `scripts/diagnostics/` (side investigations). Fits are written to `output/`; only the
+results behind the paper and the ESM (`recovery_results.csv`, `recovery_metrics.csv`
+and a few check outputs) are tracked.
 
 ## Methods compared
 

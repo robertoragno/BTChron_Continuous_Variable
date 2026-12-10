@@ -4,7 +4,6 @@
 .httr-oauth
 .DS_Store
 *.Rproj
-**/output/
 **/archive/
 .lintr
 
@@ -15,9 +14,6 @@ Simulations/logs/
 # Compiled Stan binaries sit next to their .stan source; machine-specific, rebuilt on run
 Simulations/**/models/*
 !Simulations/**/models/*.stan
-Real_Data/**/models/*
-!Real_Data/**/models/*.stan
-!Real_Data/**/models/.gitkeep
 
 # Manuscript draft and LaTeX build artefacts — never committed
 Manuscript.*
@@ -35,8 +31,17 @@ RESULTS.html
 # Side tests, not part of the paper
 Simulations/sandbox/
 
-# McMillan 2010 thesis, not redistributed (see Real_Data/dataset_2/README.md)
-Real_Data/dataset_2/data/mcmillan2010.pdf
-Real_Data/dataset_2/data/mcmillan2010_pdf_text.txt
-Real_Data/dataset_2/data/appendixA.csv
-Real_Data/dataset_2/data/pipe_counts_raw.csv
+# Real data, not part of this paper
+Real_Data/
+
+# Fit outputs: only the files behind the paper and ESM numbers are kept
+**/output/*
+!**/output/recovery_results.csv
+!**/output/recovery_metrics.csv
+!Simulations/shared/output/*.csv
+!Simulations/esm/*/output/*
+!Simulations/time_as_predictor/Case3_OverlappingPhases/output/check_window_shape.csv
+!Simulations/time_as_response/Case1_Radiocarbon/output/nimble_nonconverged.csv
+!Simulations/time_as_predictor/Case1_Radiocarbon/output/diagnostics/
+Simulations/time_as_predictor/Case1_Radiocarbon/output/diagnostics/*
+!Simulations/time_as_predictor/Case1_Radiocarbon/output/diagnostics/window_prior.csv

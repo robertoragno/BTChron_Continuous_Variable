@@ -1,0 +1,379 @@
+"figure","level","model","n","metric","value","lo","hi"
+"recovery_summary","Hallstatt plateau","Midpoint",360,"Slope bias",0.00348545221285904,-0.0124457311564828,0.0194166355822009
+"recovery_summary","Hallstatt plateau","Midpoint",360,"Slope ratio",0.290933329266799,0.278071051360017,0.303795607173581
+"recovery_summary","Hallstatt plateau","Midpoint",360,"90% coverage",0.00833333333333333,0.00235245718444543,0.022070470630893
+"recovery_summary","Hallstatt plateau","Midpoint",360,"90% interval width",0.0509439252780271,0.0482156164103161,0.053672234145738
+"recovery_summary","Hallstatt plateau","Midpoint",360,"Relative interval width",0.252725713278313,0.239190953228458,0.266260473328167
+"recovery_summary","Hallstatt plateau","Midpoint",360,"Bias in sigma",-0.864749692832162,-2.11686946130498,0.38737007564066
+"recovery_summary","Hallstatt plateau","Full distribution",360,"Slope bias",-0.00180824516116873,-0.00745390578243968,0.00383741546010222
+"recovery_summary","Hallstatt plateau","Full distribution",360,"Slope ratio",0.943235349060342,0.917387950329432,0.969082747791251
+"recovery_summary","Hallstatt plateau","Full distribution",360,"90% coverage",0.9,0.865816408376139,0.92778652779808
+"recovery_summary","Hallstatt plateau","Full distribution",360,"90% interval width",0.133750100018958,0.125713756217437,0.141786443820479
+"recovery_summary","Hallstatt plateau","Full distribution",360,"Relative interval width",0.66351560551845,0.623648423939781,0.703382787097118
+"recovery_summary","Hallstatt plateau","Full distribution",360,"Bias in sigma",-2.61452395019327,-3.59328368397963,-1.63576421640691
+"recovery_summary","Hallstatt plateau","Calibrated median",360,"Slope bias",0.00200321828919238,-0.0105998593208375,0.0146062958992222
+"recovery_summary","Hallstatt plateau","Calibrated median",360,"Slope ratio",0.448294051906725,0.433647566727705,0.462940537085745
+"recovery_summary","Hallstatt plateau","Calibrated median",360,"90% coverage",0.0527777777777778,0.0331640713673029,0.0795355132927518
+"recovery_summary","Hallstatt plateau","Calibrated median",360,"90% interval width",0.0724556781215046,0.069003858669773,0.0759074975732361
+"recovery_summary","Hallstatt plateau","Calibrated median",360,"Relative interval width",0.359442521054008,0.342318525832088,0.376566516275929
+"recovery_summary","Hallstatt plateau","Calibrated median",360,"Bias in sigma",20.6293028293901,19.3355178744011,21.9230877843791
+"recovery_summary","Hallstatt plateau,
+not converged","Midpoint",40,"Slope bias",-0.0105760988856076,-0.05713261505394,0.0359804172827247
+"recovery_summary","Hallstatt plateau,
+not converged","Midpoint",40,"Slope ratio",0.141754854231817,0.103485670506425,0.180024037957208
+"recovery_summary","Hallstatt plateau,
+not converged","Midpoint",40,"90% coverage",0,1.21993065751863e-05,0.0604979752140795
+"recovery_summary","Hallstatt plateau,
+not converged","Midpoint",40,"90% interval width",0.0558211649491125,0.0514513604660862,0.0601909694321388
+"recovery_summary","Hallstatt plateau,
+not converged","Midpoint",40,"Relative interval width",0.344675173420548,0.317693237099907,0.37165710974119
+"recovery_summary","Hallstatt plateau,
+not converged","Midpoint",40,"Bias in sigma",-0.599078300657595,-5.18531211726465,3.98715551594946
+"recovery_summary","Hallstatt plateau,
+not converged","Full distribution",40,"Slope bias",-0.0154826855901076,-0.0447809204266287,0.0138155492464134
+"recovery_summary","Hallstatt plateau,
+not converged","Full distribution",40,"Slope ratio",0.6052972100239,0.481854955380575,0.728739464667224
+"recovery_summary","Hallstatt plateau,
+not converged","Full distribution",40,"90% coverage",0.775,0.629428269940669,0.882420091973235
+"recovery_summary","Hallstatt plateau,
+not converged","Full distribution",40,"90% interval width",0.29226877766375,0.267003334082829,0.317534221244671
+"recovery_summary","Hallstatt plateau,
+not converged","Full distribution",40,"Relative interval width",1.80465226260503,1.64864743619663,1.96065708901343
+"recovery_summary","Hallstatt plateau,
+not converged","Full distribution",40,"Bias in sigma",-11.3862306056576,-15.9720043353151,-6.80045687600004
+"recovery_summary","Hallstatt plateau,
+not converged","Calibrated median",40,"Slope bias",-0.0127674236681077,-0.0535081833179185,0.0279733359817032
+"recovery_summary","Hallstatt plateau,
+not converged","Calibrated median",40,"Slope ratio",0.263634488032699,0.204688823266375,0.322580152799023
+"recovery_summary","Hallstatt plateau,
+not converged","Calibrated median",40,"90% coverage",0.025,0.00271081848603812,0.110949380478469
+"recovery_summary","Hallstatt plateau,
+not converged","Calibrated median",40,"90% interval width",0.0868800530056063,0.0798992487938296,0.0938608572173829
+"recovery_summary","Hallstatt plateau,
+not converged","Calibrated median",40,"Relative interval width",0.536452389766364,0.493348489937285,0.579556289595442
+"recovery_summary","Hallstatt plateau,
+not converged","Calibrated median",40,"Bias in sigma",22.4216669618424,18.1651616397631,26.6781722839217
+"checks/recovery_by_n","N = 50","Midpoint",100,"Slope bias",-0.0259792335762294,-0.0562472450028962,0.00428877785043731
+"checks/recovery_by_n","N = 50","Midpoint",100,"Slope ratio",0.272807299494089,0.237105750909469,0.308508848078709
+"checks/recovery_by_n","N = 50","Midpoint",100,"90% coverage",0.03,0.00852028310740358,0.0778875694264025
+"checks/recovery_by_n","N = 50","Midpoint",100,"90% interval width",0.0824195334357,0.077718788184076,0.087120278687324
+"checks/recovery_by_n","N = 50","Midpoint",100,"Relative interval width",0.418781487894653,0.394896554206881,0.442666421582425
+"checks/recovery_by_n","N = 50","Midpoint",100,"Bias in sigma",0.742387312827626,-2.29308765316111,3.77786227881637
+"checks/recovery_by_n","N = 50","Full distribution",100,"Slope bias",-0.00569739880827944,-0.0228060539020373,0.0114112562854785
+"checks/recovery_by_n","N = 50","Full distribution",100,"Slope ratio",0.817217704691332,0.74070641512246,0.893728994260204
+"checks/recovery_by_n","N = 50","Full distribution",100,"90% coverage",0.89,0.817719114911607,0.940130814514532
+"checks/recovery_by_n","N = 50","Full distribution",100,"90% interval width",0.244989990290639,0.228563331439969,0.261416649141309
+"checks/recovery_by_n","N = 50","Full distribution",100,"Relative interval width",1.24481744043422,1.16135202455695,1.32828285631149
+"checks/recovery_by_n","N = 50","Full distribution",100,"Bias in sigma",-5.22891961967237,-8.19122792731248,-2.26661131203227
+"checks/recovery_by_n","N = 50","Calibrated median",100,"Slope bias",-0.0207446866469294,-0.0452988640468161,0.00380949075295726
+"checks/recovery_by_n","N = 50","Calibrated median",100,"Slope ratio",0.428351544001473,0.387223331587327,0.469479756415619
+"checks/recovery_by_n","N = 50","Calibrated median",100,"90% coverage",0.12,0.0673041349727928,0.19428543592575
+"checks/recovery_by_n","N = 50","Calibrated median",100,"90% interval width",0.117685372473522,0.113573629381795,0.12179711556525
+"checks/recovery_by_n","N = 50","Calibrated median",100,"Relative interval width",0.597970570002652,0.577078412306349,0.618862727698955
+"checks/recovery_by_n","N = 50","Calibrated median",100,"Bias in sigma",21.9904446728276,19.0005459038054,24.9803434418498
+"checks/recovery_by_n","N = 100","Midpoint",100,"Slope bias",-0.00620400992840669,-0.0350845652820471,0.0226765454252337
+"checks/recovery_by_n","N = 100","Midpoint",100,"Slope ratio",0.267119008836553,0.241744667381524,0.292493350291582
+"checks/recovery_by_n","N = 100","Midpoint",100,"90% coverage",0,4.89807310439749e-06,0.0247452700152699
+"checks/recovery_by_n","N = 100","Midpoint",100,"90% interval width",0.0554809833561875,0.0531665143013083,0.0577954524110667
+"checks/recovery_by_n","N = 100","Midpoint",100,"Relative interval width",0.300338173935294,0.28780913483897,0.312867213031618
+"checks/recovery_by_n","N = 100","Midpoint",100,"Bias in sigma",-2.19365385930388,-4.54807578152015,0.16076806291239
+"checks/recovery_by_n","N = 100","Full distribution",100,"Slope bias",-0.00681501908365669,-0.0207305612710997,0.0071005231037863
+"checks/recovery_by_n","N = 100","Full distribution",100,"Slope ratio",0.88384447673784,0.815886939999591,0.951802013476088
+"checks/recovery_by_n","N = 100","Full distribution",100,"90% coverage",0.86,0.7821016190219,0.917434037253315
+"checks/recovery_by_n","N = 100","Full distribution",100,"90% interval width",0.1777217251651,0.163769364665433,0.191674085664767
+"checks/recovery_by_n","N = 100","Full distribution",100,"Relative interval width",0.962070518145628,0.886541458978556,1.0375995773127
+"checks/recovery_by_n","N = 100","Full distribution",100,"Bias in sigma",-5.36183073630388,-7.55668677700412,-3.16697469560364
+"checks/recovery_by_n","N = 100","Calibrated median",100,"Slope bias",-0.00733025310490669,-0.0306237982027841,0.0159632919929707
+"checks/recovery_by_n","N = 100","Calibrated median",100,"Slope ratio",0.426017101612089,0.391082799512639,0.460951403711539
+"checks/recovery_by_n","N = 100","Calibrated median",100,"90% coverage",0.08,0.0385494024893687,0.145267484189688
+"checks/recovery_by_n","N = 100","Calibrated median",100,"90% interval width",0.081325621699055,0.0792031709745331,0.0834480724235769
+"checks/recovery_by_n","N = 100","Calibrated median",100,"Relative interval width",0.440244336666442,0.428754760665633,0.451733912667251
+"checks/recovery_by_n","N = 100","Calibrated median",100,"Bias in sigma",20.0611193356961,17.7372952124018,22.3849434589905
+"checks/recovery_by_n","N = 200","Midpoint",100,"Slope bias",0.0216205460388638,-0.00907381161207063,0.0523149036897983
+"checks/recovery_by_n","N = 200","Midpoint",100,"Slope ratio",0.282730601645078,0.261248902525906,0.304212300764251
+"checks/recovery_by_n","N = 200","Midpoint",100,"90% coverage",0,4.89807310439749e-06,0.0247452700152699
+"checks/recovery_by_n","N = 200","Midpoint",100,"90% interval width",0.041290297953905,0.0395163738999204,0.0430642220078896
+"checks/recovery_by_n","N = 200","Midpoint",100,"Relative interval width",0.201946117624872,0.193270058273993,0.210622176975751
+"checks/recovery_by_n","N = 200","Midpoint",100,"Bias in sigma",-1.07241697414166,-3.1498375586508,1.00500361036748
+"checks/recovery_by_n","N = 200","Full distribution",100,"Slope bias",0.00173545358586382,-0.00535368312455695,0.00882459029628459
+"checks/recovery_by_n","N = 200","Full distribution",100,"Slope ratio",0.968048771300696,0.935088343345542,1.00100919925585
+"checks/recovery_by_n","N = 200","Full distribution",100,"90% coverage",0.88,0.80571456407425,0.932695865027207
+"checks/recovery_by_n","N = 200","Full distribution",100,"90% interval width",0.11079287438051,0.101487472243536,0.120098276517484
+"checks/recovery_by_n","N = 200","Full distribution",100,"Relative interval width",0.541875257636112,0.496363601687348,0.587386913584876
+"checks/recovery_by_n","N = 200","Full distribution",100,"Bias in sigma",-2.62904418314166,-4.1314966110202,-1.12659175526313
+"checks/recovery_by_n","N = 200","Calibrated median",100,"Slope bias",0.0159884313158638,-0.00828956242504295,0.0402664250567706
+"checks/recovery_by_n","N = 200","Calibrated median",100,"Slope ratio",0.438264411681925,0.414971225155751,0.461557598208099
+"checks/recovery_by_n","N = 200","Calibrated median",100,"90% coverage",0,4.89807310439749e-06,0.0247452700152699
+"checks/recovery_by_n","N = 200","Calibrated median",100,"90% interval width",0.0590549412936815,0.0576331180633386,0.0604767645240244
+"checks/recovery_by_n","N = 200","Calibrated median",100,"Relative interval width",0.288830953318316,0.281876978763879,0.295784927872754
+"checks/recovery_by_n","N = 200","Calibrated median",100,"Bias in sigma",20.6084825908583,18.3586756397305,22.8582895419862
+"checks/recovery_by_n","N = 500","Midpoint",100,"Slope bias",0.0188798858778218,-0.0111850978744224,0.048944869630066
+"checks/recovery_by_n","N = 500","Midpoint",100,"Slope ratio",0.29655736083672,0.277588765982629,0.315525955690811
+"checks/recovery_by_n","N = 500","Midpoint",100,"90% coverage",0,4.89807310439749e-06,0.0247452700152699
+"checks/recovery_by_n","N = 500","Midpoint",100,"90% interval width",0.02653578223475,0.0254090158446977,0.0276625486248023
+"checks/recovery_by_n","N = 500","Midpoint",100,"Relative interval width",0.129782540445109,0.124271694625849,0.135293386264369
+"checks/recovery_by_n","N = 500","Midpoint",100,"Bias in sigma",-0.829046693840901,-2.95787055405677,1.29977716637497
+"checks/recovery_by_n","N = 500","Full distribution",100,"Slope bias",-0.00192579251017819,-0.00588061918078639,0.00202903416043001
+"checks/recovery_by_n","N = 500","Full distribution",100,"Slope ratio",0.998592448834511,0.979878267163865,1.01730663050516
+"checks/recovery_by_n","N = 500","Full distribution",100,"90% coverage",0.92,0.854732515810312,0.961450597510631
+"checks/recovery_by_n","N = 500","Full distribution",100,"90% interval width",0.0649032812975,0.0621093307760659,0.0676972318189341
+"checks/recovery_by_n","N = 500","Full distribution",100,"Relative interval width",0.31743223755365,0.303767443603283,0.331097031504016
+"checks/recovery_by_n","N = 500","Full distribution",100,"Bias in sigma",-0.746983923840901,-1.44771807365448,-0.0462497740273207
+"checks/recovery_by_n","N = 500","Calibrated median",100,"Slope bias",0.0141911248098218,-0.00958647621356947,0.0379687258332131
+"checks/recovery_by_n","N = 500","Calibrated median",100,"Slope ratio",0.447128531824651,0.427650402857951,0.466606660791351
+"checks/recovery_by_n","N = 500","Calibrated median",100,"90% coverage",0,4.89807310439749e-06,0.0247452700152699
+"checks/recovery_by_n","N = 500","Calibrated median",100,"90% interval width",0.0375265269734,0.0366493198713585,0.0384037340754415
+"checks/recovery_by_n","N = 500","Calibrated median",100,"Relative interval width",0.18353662845152,0.179246339769155,0.187826917133885
+"checks/recovery_by_n","N = 500","Calibrated median",100,"Bias in sigma",20.5741103711591,18.2786229003933,22.8695978419249
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Midpoint",100,"Slope bias",-0.00436479346611697,-0.0305928126033063,0.0218632256710723
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Midpoint",100,"Slope ratio",0.395966556743153,0.374160871831409,0.417772241654897
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Midpoint",100,"90% coverage",0,4.89807310439749e-06,0.0247452700152699
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Midpoint",100,"90% interval width",0.0432212054684,0.0415077199036164,0.0449346910331836
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Midpoint",100,"Relative interval width",0.211702083436865,0.203309248020258,0.220094918853473
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Midpoint",100,"Bias in sigma",6.47843526778663,4.33394060565573,8.62292992991753
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Full distribution",100,"Slope bias",-0.00688565476111697,-0.0113472705312958,-0.00242403899093811
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Full distribution",100,"Slope ratio",0.998475554589427,0.977548758362775,1.01940235081608
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Full distribution",100,"90% coverage",0.89,0.817719114911607,0.940130814514532
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Full distribution",100,"90% interval width",0.075049179971,0.0715267862459033,0.0785715736960967
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Full distribution",100,"Relative interval width",0.367598904008013,0.350345843104075,0.384851964911951
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Full distribution",100,"Bias in sigma",-0.708640042213368,-1.80108232344958,0.383802239022846
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Calibrated median",100,"Slope bias",-0.00536075403111697,-0.0260322135857981,0.0153107055235642
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Calibrated median",100,"Slope ratio",0.529313466299527,0.506952802909221,0.551674129689833
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Calibrated median",100,"90% coverage",0.01,0.00108110170908006,0.0457788966007231
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Calibrated median",100,"90% interval width",0.054716587879175,0.0531087251275915,0.0563244506307585
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Calibrated median",100,"Relative interval width",0.268007694997002,0.260132211407364,0.27588317858664
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 15","Calibrated median",100,"Bias in sigma",20.7883451227866,18.5776683179891,22.9990219275842
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Midpoint",95,"Slope bias",0.0159534663926395,-0.015894598383807,0.047801531169086
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Midpoint",95,"Slope ratio",0.285662245500107,0.263779482700159,0.307545008300055
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Midpoint",95,"90% coverage",0,5.15518741246251e-06,0.0260271622246221
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Midpoint",95,"90% interval width",0.0416822221246368,0.0398534347999299,0.0435110094493438
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Midpoint",95,"Relative interval width",0.201279257028228,0.1924482270299,0.210110287026557
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Midpoint",95,"Bias in sigma",-1.1967349756355,-3.31562794460428,0.922157993333278
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Full distribution",95,"Slope bias",-0.000150958431571029,-0.00725962590778135,0.00695770904463929
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Full distribution",95,"Slope ratio",0.972672515111406,0.939959206772044,1.00538582345077
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Full distribution",95,"90% coverage",0.894736842105263,0.821323001069485,0.944579798216436
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Full distribution",95,"90% interval width",0.103001585532642,0.0971546960258645,0.10884847503942
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Full distribution",95,"Relative interval width",0.49738429363836,0.469150252460533,0.525618334816187
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Full distribution",95,"Bias in sigma",-2.51067715931971,-4.05018555549444,-0.971168763144977
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Calibrated median",95,"Slope bias",0.0114432370263237,-0.0137353004230587,0.0366217744757062
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Calibrated median",95,"Slope ratio",0.440890580653044,0.417062673853405,0.464718487452683
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Calibrated median",95,"90% coverage",0,5.15518741246251e-06,0.0260271622246221
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Calibrated median",95,"90% interval width",0.0592617500203489,0.0577872581003028,0.0607362419403951
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Calibrated median",95,"Relative interval width",0.286169028575809,0.27904885544124,0.293289201710379
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 30","Calibrated median",95,"Bias in sigma",20.3354385138382,18.0258302024924,22.645046825184
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Midpoint",82,"Slope bias",-0.00731143808239817,-0.045427605806645,0.0308047296418487
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Midpoint",82,"Slope ratio",0.229606972799541,0.207486988749131,0.251726956849951
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Midpoint",82,"90% coverage",0,5.96997962222879e-06,0.0300783309071068
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Midpoint",82,"90% interval width",0.0444543064409512,0.0427038751639704,0.0462047377179321
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Midpoint",82,"Relative interval width",0.20727247583361,0.199110921788484,0.215434029878736
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Midpoint",82,"Bias in sigma",6.41746105909526,4.01577485117669,8.81914726701383
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Full distribution",82,"Slope bias",-0.0133016794610567,-0.0250496862583674,-0.00155367266374603
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Full distribution",82,"Slope ratio",0.916569286958355,0.866639170131282,0.966499403785428
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Full distribution",82,"90% coverage",0.829268292682927,0.737147223785676,0.898637688381257
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Full distribution",82,"90% interval width",0.140357169903232,0.130233026752712,0.150481313053751
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Full distribution",82,"Relative interval width",0.654428792978353,0.607224002610306,0.7016335833464
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Full distribution",82,"Bias in sigma",-3.05825253602669,-5.23401796078577,-0.88248711126761
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Calibrated median",82,"Slope bias",-0.0075988802500811,-0.0406422195834227,0.0254444590832605
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Calibrated median",82,"Slope ratio",0.337010561250728,0.310766093562573,0.363255028938882
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Calibrated median",82,"90% coverage",0,5.96997962222879e-06,0.0300783309071068
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Calibrated median",82,"90% interval width",0.0625967163073598,0.061179471617072,0.0640139609976475
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Calibrated median",82,"Relative interval width",0.291863205318809,0.285255165753324,0.298471244884293
+"recovery_by_lab_error","Hallstatt plateau,
+lab error 50","Calibrated median",82,"Bias in sigma",28.8089778578757,26.3310568054147,31.2868989103368
+"recovery_by_lab_error","Steep section,
+lab error 15","Midpoint",100,"Slope bias",-0.00166112192180181,-0.00478230297707005,0.00146005913346643
+"recovery_by_lab_error","Steep section,
+lab error 15","Midpoint",100,"Slope ratio",0.993951240169753,0.979071172231224,1.00883130810828
+"recovery_by_lab_error","Steep section,
+lab error 15","Midpoint",100,"90% coverage",0.93,0.867490776035448,0.968145040930804
+"recovery_by_lab_error","Steep section,
+lab error 15","Midpoint",100,"90% interval width",0.051508563365,0.0490785864710346,0.0539385402589654
+"recovery_by_lab_error","Steep section,
+lab error 15","Midpoint",100,"Relative interval width",0.253346192401255,0.241394288611069,0.26529809619144
+"recovery_by_lab_error","Steep section,
+lab error 15","Midpoint",100,"Bias in sigma",11.3783248789413,10.6030544740368,12.1535952838458
+"recovery_by_lab_error","Steep section,
+lab error 15","Full distribution",100,"Slope bias",-0.00300745356180181,-0.00603349244869734,1.85853250937161e-05
+"recovery_by_lab_error","Steep section,
+lab error 15","Full distribution",100,"Slope ratio",0.999585371427783,0.985111308954077,1.01405943390149
+"recovery_by_lab_error","Steep section,
+lab error 15","Full distribution",100,"90% coverage",0.94,0.880525301057415,0.97457073539436
+"recovery_by_lab_error","Steep section,
+lab error 15","Full distribution",100,"90% interval width",0.0526591511315,0.0504206706483874,0.0548976316146126
+"recovery_by_lab_error","Steep section,
+lab error 15","Full distribution",100,"Relative interval width",0.259005387894645,0.247995364121657,0.270015411667633
+"recovery_by_lab_error","Steep section,
+lab error 15","Full distribution",100,"Bias in sigma",0.0364618439412928,-0.63481072843124,0.707734416313825
+"recovery_by_lab_error","Steep section,
+lab error 15","Calibrated median",100,"Slope bias",-0.00187794935180181,-0.00513382056416858,0.00137792186056496
+"recovery_by_lab_error","Steep section,
+lab error 15","Calibrated median",100,"Slope ratio",1.00700079546097,0.991490509630665,1.02251108129128
+"recovery_by_lab_error","Steep section,
+lab error 15","Calibrated median",100,"90% coverage",0.92,0.854732515810312,0.961450597510631
+"recovery_by_lab_error","Steep section,
+lab error 15","Calibrated median",100,"90% interval width",0.0523796149295,0.0500131607751017,0.0547460690838983
+"recovery_by_lab_error","Steep section,
+lab error 15","Calibrated median",100,"Relative interval width",0.257630481902545,0.24599101633911,0.26926994746598
+"recovery_by_lab_error","Steep section,
+lab error 15","Calibrated median",100,"Bias in sigma",12.4847221589413,11.647603836212,13.3218404816706
+"recovery_by_lab_error","Steep section,
+lab error 30","Midpoint",100,"Slope bias",0.00366416392609515,-0.000705554594065905,0.00803388244625621
+"recovery_by_lab_error","Steep section,
+lab error 30","Midpoint",100,"Slope ratio",1.03688590837021,1.01657238088944,1.05719943585097
+"recovery_by_lab_error","Steep section,
+lab error 30","Midpoint",100,"90% coverage",0.8,0.713720427172683,0.869209584581315
+"recovery_by_lab_error","Steep section,
+lab error 30","Midpoint",100,"90% interval width",0.058618689733,0.0562692449287062,0.0609681345372938
+"recovery_by_lab_error","Steep section,
+lab error 30","Midpoint",100,"Relative interval width",0.301964423306838,0.28986164945346,0.314067197160216
+"recovery_by_lab_error","Steep section,
+lab error 30","Midpoint",100,"Bias in sigma",21.4983546804328,20.4418558787933,22.5548534820724
+"recovery_by_lab_error","Steep section,
+lab error 30","Full distribution",100,"Slope bias",0.00310656069609515,-0.000652896855091245,0.00686601824728155
+"recovery_by_lab_error","Steep section,
+lab error 30","Full distribution",100,"Slope ratio",0.987000852879476,0.968585893324591,1.00541581243436
+"recovery_by_lab_error","Steep section,
+lab error 30","Full distribution",100,"90% coverage",0.89,0.817719114911607,0.940130814514532
+"recovery_by_lab_error","Steep section,
+lab error 30","Full distribution",100,"90% interval width",0.0590947566595,0.057184762911955,0.061004750407045
+"recovery_by_lab_error","Steep section,
+lab error 30","Full distribution",100,"Relative interval width",0.304416802839216,0.294577787959762,0.314255817718671
+"recovery_by_lab_error","Steep section,
+lab error 30","Full distribution",100,"Bias in sigma",0.196318980432829,-0.723285938183024,1.11592389904868
+"recovery_by_lab_error","Steep section,
+lab error 30","Calibrated median",100,"Slope bias",0.00349443845609515,-0.000705311095853101,0.00769418800804339
+"recovery_by_lab_error","Steep section,
+lab error 30","Calibrated median",100,"Slope ratio",1.02428308812555,1.00408480175445,1.04448137449666
+"recovery_by_lab_error","Steep section,
+lab error 30","Calibrated median",100,"90% coverage",0.81,0.724902683358592,0.877460372876901
+"recovery_by_lab_error","Steep section,
+lab error 30","Calibrated median",100,"90% interval width",0.0574226574425,0.0551895747327463,0.0596557401522537
+"recovery_by_lab_error","Steep section,
+lab error 30","Calibrated median",100,"Relative interval width",0.295803262037246,0.284299908145874,0.307306615928618
+"recovery_by_lab_error","Steep section,
+lab error 30","Calibrated median",100,"Bias in sigma",20.4684329354328,19.3669333082696,21.5699325625961
+"recovery_by_lab_error","Steep section,
+lab error 50","Midpoint",100,"Slope bias",-0.00292856244734357,-0.0109351972292692,0.00507807233458207
+"recovery_by_lab_error","Steep section,
+lab error 50","Midpoint",100,"Slope ratio",1.15392610182172,1.12910044049874,1.1787517631447
+"recovery_by_lab_error","Steep section,
+lab error 50","Midpoint",100,"90% coverage",0.54,0.442341059601741,0.635380564816748
+"recovery_by_lab_error","Steep section,
+lab error 50","Midpoint",100,"90% interval width",0.073512156176,0.0713878219396711,0.0756364904123289
+"recovery_by_lab_error","Steep section,
+lab error 50","Midpoint",100,"Relative interval width",0.378994355201133,0.368042279707637,0.389946430694628
+"recovery_by_lab_error","Steep section,
+lab error 50","Midpoint",100,"Bias in sigma",43.6989848670758,42.1502772552034,45.2476924789483
+"recovery_by_lab_error","Steep section,
+lab error 50","Full distribution",100,"Slope bias",0.00253911145265643,-0.00155510966328442,0.00663333256859729
+"recovery_by_lab_error","Steep section,
+lab error 50","Full distribution",100,"Slope ratio",0.998639679153617,0.978390223560683,1.01888913474655
+"recovery_by_lab_error","Steep section,
+lab error 50","Full distribution",100,"90% coverage",0.95,0.893899926116897,0.980668188014133
+"recovery_by_lab_error","Steep section,
+lab error 50","Full distribution",100,"90% interval width",0.0701305847285,0.068170772395921,0.072090397061079
+"recovery_by_lab_error","Steep section,
+lab error 50","Full distribution",100,"Relative interval width",0.361560551637495,0.351456674266211,0.371664429008779
+"recovery_by_lab_error","Steep section,
+lab error 50","Full distribution",100,"Bias in sigma",0.0449328870758398,-1.2412546162039,1.33112039035558
+"recovery_by_lab_error","Steep section,
+lab error 50","Calibrated median",100,"Slope bias",-0.00174450062734357,-0.00756028830199375,0.00407128704730662
+"recovery_by_lab_error","Steep section,
+lab error 50","Calibrated median",100,"Slope ratio",1.08838936688905,1.0657272459159,1.1110514878622
+"recovery_by_lab_error","Steep section,
+lab error 50","Calibrated median",100,"90% coverage",0.73,0.637329034223607,0.809576756795128
+"recovery_by_lab_error","Steep section,
+lab error 50","Calibrated median",100,"90% interval width",0.0697817825615,0.0677400139387107,0.0718235511842893
+"recovery_by_lab_error","Steep section,
+lab error 50","Calibrated median",100,"Relative interval width",0.359762290516458,0.349235884777368,0.370288696255548
+"recovery_by_lab_error","Steep section,
+lab error 50","Calibrated median",100,"Bias in sigma",38.6188056370758,36.9823885498152,40.2552227243365
+"recovery_by_window","Hallstatt plateau","Midpoint",277,"Slope bias",0.00173127089506283,-0.0165806286541996,0.0200431704443253
+"recovery_by_window","Hallstatt plateau","Midpoint",277,"Slope ratio",0.306449252334545,0.291470339211634,0.321428165457456
+"recovery_by_window","Hallstatt plateau","Midpoint",277,"90% coverage",0,1.77108719229362e-06,0.00901927974870653
+"recovery_by_window","Hallstatt plateau","Midpoint",277,"90% interval width",0.0430584287972509,0.0420313193506818,0.04408553824382
+"recovery_by_window","Hallstatt plateau","Midpoint",277,"Relative interval width",0.20679618070376,0.201863294933232,0.211729066474287
+"recovery_by_window","Hallstatt plateau","Midpoint",277,"Bias in sigma",3.82810653768629,2.48197219282566,5.17424088254691
+"recovery_by_window","Hallstatt plateau","Full distribution",277,"Slope bias",-0.00647524997443175,-0.0110436600853677,-0.00190683986349576
+"recovery_by_window","Hallstatt plateau","Full distribution",277,"Slope ratio",0.963148531468758,0.942734544091695,0.98356251884582
+"recovery_by_window","Hallstatt plateau","Full distribution",277,"90% coverage",0.873646209386282,0.830696257261752,0.908839927290403
+"recovery_by_window","Hallstatt plateau","Full distribution",277,"90% interval width",0.103968796226592,0.099012399354162,0.108925193099022
+"recovery_by_window","Hallstatt plateau","Full distribution",277,"Relative interval width",0.499329645149509,0.47552561950573,0.523133670793288
+"recovery_by_window","Hallstatt plateau","Full distribution",277,"Bias in sigma",-2.02222036935342,-2.94821985310578,-1.09622088560107
+"recovery_by_window","Hallstatt plateau","Calibrated median",277,"Slope bias",-0.00026020240475666,-0.0152698708009518,0.0147494659914385
+"recovery_by_window","Hallstatt plateau","Calibrated median",277,"Slope ratio",0.439190585283218,0.422672901707683,0.455708268858753
+"recovery_by_window","Hallstatt plateau","Calibrated median",277,"90% coverage",0.0036101083032491,0.000389798328130325,0.0167478204901877
+"recovery_by_window","Hallstatt plateau","Calibrated median",277,"90% interval width",0.0586081435994735,0.0576527218475575,0.0595635653513894
+"recovery_by_window","Hallstatt plateau","Calibrated median",277,"Relative interval width",0.281476602678136,0.276888010507534,0.286065194848739
+"recovery_by_window","Hallstatt plateau","Calibrated median",277,"Bias in sigma",23.0073550737874,21.594906909296,24.4198032382787
+"recovery_by_window","Steep section","Midpoint",300,"Slope bias",-0.000308506814350076,-0.0035282903231788,0.00291127669447865
+"recovery_by_window","Steep section","Midpoint",300,"Slope ratio",1.06059674341015,1.04667480579571,1.07451868102459
+"recovery_by_window","Steep section","Midpoint",300,"90% coverage",0.756666666666667,0.705806187492995,0.802602360414518
+"recovery_by_window","Steep section","Midpoint",300,"90% interval width",0.0612131364246667,0.0595150448029884,0.0629112280463449
+"recovery_by_window","Steep section","Midpoint",300,"Relative interval width",0.310514417912885,0.301900549023532,0.319128286802238
+"recovery_by_window","Steep section","Midpoint",300,"Bias in sigma",25.5252214754833,23.8246735768163,27.2257693741504
+"recovery_by_window","Steep section","Full distribution",300,"Slope bias",0.000879406195649924,-0.00124717476598789,0.00300598715728774
+"recovery_by_window","Steep section","Full distribution",300,"Slope ratio",0.995624569712073,0.985371875505953,1.00587726391819
+"recovery_by_window","Steep section","Full distribution",300,"90% coverage",0.926666666666667,0.893028601797823,0.952129931607552
+"recovery_by_window","Steep section","Full distribution",300,"90% interval width",0.0606281641731667,0.0591873651965265,0.0620689631498068
+"recovery_by_window","Steep section","Full distribution",300,"Relative interval width",0.307547043117554,0.300238336495218,0.314855749739889
+"recovery_by_window","Steep section","Full distribution",300,"Bias in sigma",0.0925712371499874,-0.478146790672626,0.663289264972601
+"recovery_by_window","Steep section","Calibrated median",300,"Slope bias",-4.26705076834113e-05,-0.00267580100567482,0.00259045999030799
+"recovery_by_window","Steep section","Calibrated median",300,"Slope ratio",1.03967230369916,1.02779430742138,1.05155029997694
+"recovery_by_window","Steep section","Calibrated median",300,"90% coverage",0.82,0.77356617919552,0.860295120780121
+"recovery_by_window","Steep section","Calibrated median",300,"90% interval width",0.0598613516445,0.0583304885721073,0.0613922147168927
+"recovery_by_window","Steep section","Calibrated median",300,"Relative interval width",0.303657251483036,0.295891678869168,0.311422824096904
+"recovery_by_window","Steep section","Calibrated median",300,"Bias in sigma",23.8573202438167,22.4059575304279,25.3086829572054

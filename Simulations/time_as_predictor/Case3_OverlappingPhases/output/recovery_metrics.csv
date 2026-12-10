@@ -1,0 +1,133 @@
+"figure","level","model","n","metric","value","lo","hi"
+"recovery_summary","all","Midpoint / Median",400,"Slope bias",2.68155749279402e-05,-9.4833955427487e-05,0.000148465105283367
+"recovery_summary","all","Midpoint / Median",400,"Slope ratio",1.00085992392646,0.993662331723252,1.00805751612966
+"recovery_summary","all","Midpoint / Median",400,"90% coverage",0.87,0.834412758970432,0.900257385912169
+"recovery_summary","all","Midpoint / Median",400,"90% interval width",0.00357083349292713,0.00336635417090023,0.00377531281495402
+"recovery_summary","all","Midpoint / Median",400,"Relative interval width",0.247173144945457,0.233019083379211,0.261327206511702
+"recovery_summary","all","Midpoint / Median",400,"Bias in sigma",0.408550065781759,0.355429766108918,0.461670365454601
+"recovery_summary","all","Full distribution",400,"Slope bias",3.49672090779401e-05,-0.000112199140713514,0.000182133558869394
+"recovery_summary","all","Full distribution",400,"Slope ratio",0.966439232776157,0.958383761974668,0.974494703577645
+"recovery_summary","all","Full distribution",400,"90% coverage",0.7625,0.7190054874669,0.8022117219808
+"recovery_summary","all","Full distribution",400,"90% interval width",0.00318440700711731,0.00299404257014318,0.00337477144409144
+"recovery_summary","all","Full distribution",400,"Relative interval width",0.220424698125682,0.207247669102663,0.2336017271487
+"recovery_summary","all","Full distribution",400,"Bias in sigma",-0.159052025043241,-0.184335564637256,-0.133768485449226
+"checks/recovery_by_n","N = 50","Midpoint / Median",100,"Slope bias",9.7959228920253e-05,-0.000215684724428101,0.000411603182268607
+"checks/recovery_by_n","N = 50","Midpoint / Median",100,"Slope ratio",0.9988373397102,0.980624308185032,1.01705037123537
+"checks/recovery_by_n","N = 50","Midpoint / Median",100,"90% coverage",0.97,0.922112430573597,0.991479716892596
+"checks/recovery_by_n","N = 50","Midpoint / Median",100,"90% interval width",0.005626149539965,0.00516711137211686,0.00608518770781314
+"checks/recovery_by_n","N = 50","Midpoint / Median",100,"Relative interval width",0.368241545011086,0.338196676323057,0.398286413699114
+"checks/recovery_by_n","N = 50","Midpoint / Median",100,"Bias in sigma",0.460951735479433,0.34370245572965,0.578201015229216
+"checks/recovery_by_n","N = 50","Full distribution",100,"Slope bias",9.2209068970253e-05,-0.000279512931179696,0.000463931069120202
+"checks/recovery_by_n","N = 50","Full distribution",100,"Slope ratio",0.972376712717158,0.951511660253699,0.993241765180617
+"checks/recovery_by_n","N = 50","Full distribution",100,"90% coverage",0.82,0.736163335095013,0.88563314782943
+"checks/recovery_by_n","N = 50","Full distribution",100,"90% interval width",0.00494032568484,0.00448774034263788,0.00539291102704212
+"checks/recovery_by_n","N = 50","Full distribution",100,"Relative interval width",0.323353147675977,0.293730627961913,0.35297566739004
+"checks/recovery_by_n","N = 50","Full distribution",100,"Bias in sigma",-0.211187208920567,-0.2879799969353,-0.134394420905833
+"checks/recovery_by_n","N = 100","Midpoint / Median",100,"Slope bias",-5.69548622617294e-05,-0.000336605941764468,0.00022269621724101
+"checks/recovery_by_n","N = 100","Midpoint / Median",100,"Slope ratio",1.00484581220446,0.986452936752301,1.02323868765661
+"checks/recovery_by_n","N = 100","Midpoint / Median",100,"90% coverage",0.83,0.747507365508393,0.893722994205093
+"checks/recovery_by_n","N = 100","Midpoint / Median",100,"90% interval width",0.003901598078585,0.00358881451559172,0.00421438164157828
+"checks/recovery_by_n","N = 100","Midpoint / Median",100,"Relative interval width",0.293400777622096,0.269879405414808,0.316922149829384
+"checks/recovery_by_n","N = 100","Midpoint / Median",100,"Bias in sigma",0.353461751712861,0.247862467990043,0.459061035435679
+"checks/recovery_by_n","N = 100","Full distribution",100,"Slope bias",7.0700804882705e-06,-0.000270183345867884,0.000284323506844425
+"checks/recovery_by_n","N = 100","Full distribution",100,"Slope ratio",0.976746017343694,0.95909043898053,0.994401595706858
+"checks/recovery_by_n","N = 100","Full distribution",100,"90% coverage",0.81,0.724902683358592,0.877460372876901
+"checks/recovery_by_n","N = 100","Full distribution",100,"90% interval width",0.003531203388235,0.00323280461906083,0.00382960215740917
+"checks/recovery_by_n","N = 100","Full distribution",100,"Relative interval width",0.265547039746769,0.243107406254605,0.287986673238933
+"checks/recovery_by_n","N = 100","Full distribution",100,"Bias in sigma",-0.157002788687139,-0.198732482178068,-0.11527309519621
+"checks/recovery_by_n","N = 200","Midpoint / Median",100,"Slope bias",0.000150665552105609,-4.69055928922281e-05,0.000348236697103445
+"checks/recovery_by_n","N = 200","Midpoint / Median",100,"Slope ratio",1.00058598918702,0.989488261033219,1.01168371734082
+"checks/recovery_by_n","N = 200","Midpoint / Median",100,"90% coverage",0.84,0.758940495296815,0.901724275944683
+"checks/recovery_by_n","N = 200","Midpoint / Median",100,"90% interval width",0.0028672411571455,0.00267735833790775,0.00305712397638325
+"checks/recovery_by_n","N = 200","Midpoint / Median",100,"Relative interval width",0.181788281985323,0.169749367364648,0.193827196605997
+"checks/recovery_by_n","N = 200","Midpoint / Median",100,"Bias in sigma",0.422478039904069,0.330475320238133,0.514480759570005
+"checks/recovery_by_n","N = 200","Full distribution",100,"Slope bias",0.000251929015405609,-1.24837286443784e-05,0.000516341759455596
+"checks/recovery_by_n","N = 200","Full distribution",100,"Slope ratio",0.965607203966258,0.952451156852823,0.978763251079694
+"checks/recovery_by_n","N = 200","Full distribution",100,"90% coverage",0.71,0.616027145814407,0.792016054748138
+"checks/recovery_by_n","N = 200","Full distribution",100,"90% interval width",0.002575237654087,0.002382565793315,0.002767909514859
+"checks/recovery_by_n","N = 200","Full distribution",100,"Relative interval width",0.163274731068124,0.151058986163176,0.175490475973072
+"checks/recovery_by_n","N = 200","Full distribution",100,"Bias in sigma",-0.155291547745931,-0.194720384689292,-0.115862710802569
+"checks/recovery_by_n","N = 500","Midpoint / Median",100,"Slope bias",-8.44076190523717e-05,-0.000230531814335296,6.17165762305522e-05
+"checks/recovery_by_n","N = 500","Midpoint / Median",100,"Slope ratio",1.00166607538172,0.992649545774148,1.0106826049893
+"checks/recovery_by_n","N = 500","Midpoint / Median",100,"90% coverage",0.84,0.758940495296815,0.901724275944683
+"checks/recovery_by_n","N = 500","Midpoint / Median",100,"90% interval width",0.001888345196013,0.00174701080824472,0.00202967958378128
+"checks/recovery_by_n","N = 500","Midpoint / Median",100,"Relative interval width",0.140522071303611,0.130004608205466,0.151039534401756
+"checks/recovery_by_n","N = 500","Midpoint / Median",100,"Bias in sigma",0.397308736030674,0.288310186818213,0.506307285243135
+"checks/recovery_by_n","N = 500","Full distribution",100,"Slope bias",-0.000211339328552372,-0.000455622793593481,3.29441364887378e-05
+"checks/recovery_by_n","N = 500","Full distribution",100,"Slope ratio",0.953981267269657,0.94204732647082,0.965915208068494
+"checks/recovery_by_n","N = 500","Full distribution",100,"90% coverage",0.71,0.616027145814407,0.792016054748138
+"checks/recovery_by_n","N = 500","Full distribution",100,"90% interval width",0.00169086130130725,0.00155427520899678,0.00182744739361772
+"checks/recovery_by_n","N = 500","Full distribution",100,"Relative interval width",0.125826216969484,0.115662100449232,0.135990333489736
+"checks/recovery_by_n","N = 500","Full distribution",100,"Bias in sigma",-0.112726554819326,-0.142978819862062,-0.0824742897765894
+"recovery_by_overlap","overlap 0","Midpoint / Median",100,"Slope bias",-5.77353289858356e-05,-0.000222374517600478,0.000106903859628807
+"recovery_by_overlap","overlap 0","Midpoint / Median",100,"Slope ratio",1.00055923754128,0.990571049250565,1.010547425832
+"recovery_by_overlap","overlap 0","Midpoint / Median",100,"90% coverage",0.91,0.842205388562474,0.954530081521307
+"recovery_by_overlap","overlap 0","Midpoint / Median",100,"90% interval width",0.002774468155381,0.00256576022727573,0.00298317608348627
+"recovery_by_overlap","overlap 0","Midpoint / Median",100,"Relative interval width",0.196200936476228,0.181441822782727,0.210960050169729
+"recovery_by_overlap","overlap 0","Midpoint / Median",100,"Bias in sigma",0.306212722845843,0.223604149236191,0.388821296455495
+"recovery_by_overlap","overlap 0","Full distribution",100,"Slope bias",-6.57217428058356e-05,-0.000224232837535869,9.27893519241975e-05
+"recovery_by_overlap","overlap 0","Full distribution",100,"Slope ratio",1.00166716473049,0.992055953372117,1.01127837608887
+"recovery_by_overlap","overlap 0","Full distribution",100,"90% coverage",0.92,0.854732515810312,0.961450597510631
+"recovery_by_overlap","overlap 0","Full distribution",100,"90% interval width",0.0026236298480757,0.00240876257934521,0.00283849711680619
+"recovery_by_overlap","overlap 0","Full distribution",100,"Relative interval width",0.185534165227695,0.170339483947519,0.200728846507871
+"recovery_by_overlap","overlap 0","Full distribution",100,"Bias in sigma",-0.004144167054157,-0.0328743162633373,0.0245859821550233
+"recovery_by_overlap","overlap 0.25","Midpoint / Median",100,"Slope bias",-2.67761708289102e-06,-0.000154549476043538,0.000149194241877756
+"recovery_by_overlap","overlap 0.25","Midpoint / Median",100,"Slope ratio",1.00410248373452,0.995470093336743,1.01273487413229
+"recovery_by_overlap","overlap 0.25","Midpoint / Median",100,"90% coverage",0.89,0.817719114911607,0.940130814514532
+"recovery_by_overlap","overlap 0.25","Midpoint / Median",100,"90% interval width",0.00282274047017,0.00261673542897212,0.00302874551136788
+"recovery_by_overlap","overlap 0.25","Midpoint / Median",100,"Relative interval width",0.185303413362508,0.171779875613551,0.198826951111464
+"recovery_by_overlap","overlap 0.25","Midpoint / Median",100,"Bias in sigma",0.457693329428889,0.342980665323826,0.572405993533951
+"recovery_by_overlap","overlap 0.25","Full distribution",100,"Slope bias",-2.78065784328907e-05,-0.000184238400043353,0.000128625243177572
+"recovery_by_overlap","overlap 0.25","Full distribution",100,"Slope ratio",0.987151800295428,0.978599364393925,0.995704236196931
+"recovery_by_overlap","overlap 0.25","Full distribution",100,"90% coverage",0.84,0.758940495296815,0.901724275944683
+"recovery_by_overlap","overlap 0.25","Full distribution",100,"90% interval width",0.002472023910795,0.0022666785163192,0.0026773693052708
+"recovery_by_overlap","overlap 0.25","Full distribution",100,"Relative interval width",0.162280051398583,0.148799817237224,0.175760285559942
+"recovery_by_overlap","overlap 0.25","Full distribution",100,"Bias in sigma",-0.0824506399211112,-0.113256656707665,-0.0516446231345572
+"recovery_by_overlap","overlap 0.5","Midpoint / Median",100,"Slope bias",-0.00014750267055943,-0.000338333411204907,4.33280700860461e-05
+"recovery_by_overlap","overlap 0.5","Midpoint / Median",100,"Slope ratio",0.982107994371693,0.971718373817637,0.992497614925748
+"recovery_by_overlap","overlap 0.5","Midpoint / Median",100,"90% coverage",0.87,0.793846418709041,0.925126026713261
+"recovery_by_overlap","overlap 0.5","Midpoint / Median",100,"90% interval width",0.002852381776405,0.0026287063669219,0.0030760571858881
+"recovery_by_overlap","overlap 0.5","Midpoint / Median",100,"Relative interval width",0.190874542642506,0.175906721070152,0.205842364214859
+"recovery_by_overlap","overlap 0.5","Midpoint / Median",100,"Bias in sigma",0.516102521320876,0.39313484479855,0.639070197843201
+"recovery_by_overlap","overlap 0.5","Full distribution",100,"Slope bias",5.66282187705696e-05,-0.000214904532798615,0.000328160970339754
+"recovery_by_overlap","overlap 0.5","Full distribution",100,"Slope ratio",0.941604263785668,0.931233117686702,0.951975409884635
+"recovery_by_overlap","overlap 0.5","Full distribution",100,"90% coverage",0.65,0.553303188119661,0.738154389875679
+"recovery_by_overlap","overlap 0.5","Full distribution",100,"90% interval width",0.0024253846081875,0.0022390904343943,0.0026116787819807
+"recovery_by_overlap","overlap 0.5","Full distribution",100,"Relative interval width",0.162300916956297,0.149834557959796,0.174767275952797
+"recovery_by_overlap","overlap 0.5","Full distribution",100,"Bias in sigma",-0.151090482679124,-0.191993590860856,-0.110187374497392
+"checks/recovery_by_assign_p","assign_p 0.2","Midpoint / Median",100,"Slope bias",0.000150665552105609,-4.69055928922281e-05,0.000348236697103445
+"checks/recovery_by_assign_p","assign_p 0.2","Midpoint / Median",100,"Slope ratio",1.00058598918702,0.989488261033219,1.01168371734082
+"checks/recovery_by_assign_p","assign_p 0.2","Midpoint / Median",100,"90% coverage",0.84,0.758940495296815,0.901724275944683
+"checks/recovery_by_assign_p","assign_p 0.2","Midpoint / Median",100,"90% interval width",0.0028672411571455,0.00267735833790775,0.00305712397638325
+"checks/recovery_by_assign_p","assign_p 0.2","Midpoint / Median",100,"Relative interval width",0.181788281985323,0.169749367364648,0.193827196605997
+"checks/recovery_by_assign_p","assign_p 0.2","Midpoint / Median",100,"Bias in sigma",0.422478039904069,0.330475320238133,0.514480759570005
+"checks/recovery_by_assign_p","assign_p 0.2","Full distribution",100,"Slope bias",0.000251929015405609,-1.24837286443784e-05,0.000516341759455596
+"checks/recovery_by_assign_p","assign_p 0.2","Full distribution",100,"Slope ratio",0.965607203966258,0.952451156852823,0.978763251079694
+"checks/recovery_by_assign_p","assign_p 0.2","Full distribution",100,"90% coverage",0.71,0.616027145814407,0.792016054748138
+"checks/recovery_by_assign_p","assign_p 0.2","Full distribution",100,"90% interval width",0.002575237654087,0.002382565793315,0.002767909514859
+"checks/recovery_by_assign_p","assign_p 0.2","Full distribution",100,"Relative interval width",0.163274731068124,0.151058986163176,0.175490475973072
+"checks/recovery_by_assign_p","assign_p 0.2","Full distribution",100,"Bias in sigma",-0.155291547745931,-0.194720384689292,-0.115862710802569
+"checks/recovery_by_assign_p","assign_p 0.35","Midpoint / Median",100,"Slope bias",7.18522465120903e-05,-0.000128147669735864,0.000271852162760045
+"checks/recovery_by_assign_p","assign_p 0.35","Midpoint / Median",100,"Slope ratio",0.992681967170384,0.98125323647302,1.00411069786775
+"checks/recovery_by_assign_p","assign_p 0.35","Midpoint / Median",100,"90% coverage",0.91,0.842205388562474,0.954530081521307
+"checks/recovery_by_assign_p","assign_p 0.35","Midpoint / Median",100,"90% interval width",0.0029433574045085,0.00273518805213772,0.00315152675687928
+"checks/recovery_by_assign_p","assign_p 0.35","Midpoint / Median",100,"Relative interval width",0.195393232713025,0.181574019779795,0.209212445646255
+"checks/recovery_by_assign_p","assign_p 0.35","Midpoint / Median",100,"Bias in sigma",0.440631151360204,0.319440127415428,0.56182217530498
+"checks/recovery_by_assign_p","assign_p 0.35","Full distribution",100,"Slope bias",8.50792526620905e-05,-0.00020306814223905,0.000373226647563231
+"checks/recovery_by_assign_p","assign_p 0.35","Full distribution",100,"Slope ratio",0.954502863534181,0.940631758738569,0.968373968329792
+"checks/recovery_by_assign_p","assign_p 0.35","Full distribution",100,"90% coverage",0.77,0.680602844396336,0.844029823478943
+"checks/recovery_by_assign_p","assign_p 0.35","Full distribution",100,"90% interval width",0.00263897485735835,0.00244356798414222,0.00283438173057448
+"checks/recovery_by_assign_p","assign_p 0.35","Full distribution",100,"Relative interval width",0.175186957464904,0.162214974995646,0.188158939934162
+"checks/recovery_by_assign_p","assign_p 0.35","Full distribution",100,"Bias in sigma",-0.125374906189796,-0.158211208226027,-0.0925386041535644
+"checks/recovery_by_assign_p","assign_p 0.5","Midpoint / Median",100,"Slope bias",-0.00014750267055943,-0.000338333411204907,4.33280700860461e-05
+"checks/recovery_by_assign_p","assign_p 0.5","Midpoint / Median",100,"Slope ratio",0.982107994371693,0.971718373817637,0.992497614925748
+"checks/recovery_by_assign_p","assign_p 0.5","Midpoint / Median",100,"90% coverage",0.87,0.793846418709041,0.925126026713261
+"checks/recovery_by_assign_p","assign_p 0.5","Midpoint / Median",100,"90% interval width",0.002852381776405,0.0026287063669219,0.0030760571858881
+"checks/recovery_by_assign_p","assign_p 0.5","Midpoint / Median",100,"Relative interval width",0.190874542642506,0.175906721070152,0.205842364214859
+"checks/recovery_by_assign_p","assign_p 0.5","Midpoint / Median",100,"Bias in sigma",0.516102521320876,0.39313484479855,0.639070197843201
+"checks/recovery_by_assign_p","assign_p 0.5","Full distribution",100,"Slope bias",5.66282187705696e-05,-0.000214904532798615,0.000328160970339754
+"checks/recovery_by_assign_p","assign_p 0.5","Full distribution",100,"Slope ratio",0.941604263785668,0.931233117686702,0.951975409884635
+"checks/recovery_by_assign_p","assign_p 0.5","Full distribution",100,"90% coverage",0.65,0.553303188119661,0.738154389875679
+"checks/recovery_by_assign_p","assign_p 0.5","Full distribution",100,"90% interval width",0.0024253846081875,0.0022390904343943,0.0026116787819807
+"checks/recovery_by_assign_p","assign_p 0.5","Full distribution",100,"Relative interval width",0.162300916956297,0.149834557959796,0.174767275952797
+"checks/recovery_by_assign_p","assign_p 0.5","Full distribution",100,"Bias in sigma",-0.151090482679124,-0.191993590860856,-0.110187374497392
