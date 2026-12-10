@@ -63,7 +63,7 @@ BTChron_Paper_1/
 │   │   ├── Case3_OverlappingPhases/  # ceramic phases that overlap at their edges
 │   │   └── Case4_MergedPhases/       # finds dated to a broad period spanning several phases
 │   ├── time_as_response/             # the same four cases, time as the response
-│   └── esm/                          # prior checks reported in the ESM
+│   └── esm/                          # extra checks reported in the ESM
 ```
 
 Every case folder has the same layout:
