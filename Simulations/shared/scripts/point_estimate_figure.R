@@ -2,9 +2,10 @@
 # case's own generator. Classical error shows as vertical scatter around the
 # 1:1 line (estimates more spread than the true dates); Berkson error shows as
 # horizontal bands (the true dates spread around a shared estimate). Each panel
-# gives the SD of the estimates over the SD of the true dates, and the slope
-# ratio a regression on the estimates would give with time as predictor
-# (cov / var of the estimate) and as response (cov / var of the true date).
+# gives the SD of the estimates over the SD of the true dates. The slope ratios
+# a regression on the estimates would give, with time as predictor
+# (cov / var of the estimate) and as response (cov / var of the true date), are
+# printed to the console only.
 # Writes figures/point_estimates.png.
 library(here)
 suppressMessages(library(rcarbon))
@@ -67,8 +68,7 @@ for (p in panels)
 	as.x <- cov(d$estimate, d$true) / var(d$estimate)
 	as.y <- cov(d$estimate, d$true) / var(d$true)
 	labels <- rbind(labels, data.frame(panel = p, x = min(d$true), y = max(d$estimate),
-	                                   text = sprintf("SD ratio %.2f\nslope ratio: %.2f as predictor, %.2f as response",
-	                                                  sd.ratio, as.x, as.y)))
+	                                   text = sprintf("SD ratio %.2f", sd.ratio)))
 	cat(p, "| SD ratio", round(sd.ratio, 2), "| as predictor", round(as.x, 2),
 	    "| as response", round(as.y, 2), "\n")
 }

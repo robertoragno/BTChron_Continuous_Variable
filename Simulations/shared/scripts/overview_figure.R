@@ -89,6 +89,8 @@ p <- ggplot(x, aes(x = value, y = case, colour = model)) +
 	facet_grid(direction ~ metric, scales = "free_x") +
 	# The error bars are explained in the caption of the paper figure
 	labs(title = "Recovery of the slope and of the residual error", x = NULL, y = NULL, colour = NULL, linetype = NULL) +
-	theme_classic() +
-	theme(legend.position = "top", panel.spacing.x = unit(1.5, "lines"))
+	theme_classic(base_size = 11) +
+	theme(plot.title = element_text(size = 12, face = "bold"),
+	      legend.position = "bottom", strip.background = element_blank(),
+	      panel.spacing.x = unit(1.5, "lines"))
 ggsave(here("Simulations", "shared", "figures", "overview.png"), p, width = 13, height = 6.5, dpi = 300)
