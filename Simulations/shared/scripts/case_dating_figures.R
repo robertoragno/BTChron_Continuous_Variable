@@ -169,8 +169,7 @@ rows3 <- ggplot(ov) +
   base_theme
 
 save_fig(strip3, rows3, "Case 3: Overlapping phases",
-         file = "case3_dating.png", xlim = c(0, 1000), strip_h = 1.8,
-         caption = "A sample dated to where two phases overlap is assigned either phase at random")
+         file = "case3_dating.png", xlim = c(0, 1000), strip_h = 1.8)
 
 # Case 4: runs of adjacent abutting phases
 

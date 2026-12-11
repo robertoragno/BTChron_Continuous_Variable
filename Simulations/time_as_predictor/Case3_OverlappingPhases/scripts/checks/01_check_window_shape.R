@@ -141,23 +141,50 @@ for (k in 1:ncol(lp$prob))
 	years <- lp$win_lo[k]:lp$win_hi[k]
 	shape <- rbind(shape,
 		data.frame(phase = paste("Phase", k), year = lp$year, density = lp$prob[, k] / sum(lp$prob[, k]),
-		           distribution = "Exact, given the label"),
+		           distribution = "True distribution"),
 		data.frame(phase = paste("Phase", k), year = years, density = 1 / length(years),
-		           distribution = "Flat window, as fitted"))
+		           distribution = "Flat window used by the model"))
 }
 shape$phase <- factor(shape$phase, levels = paste("Phase", 1:ncol(lp$prob)))
+
+# Three phases are enough to show the mismatch: the first, which is cut by the
+# start of the period, one in the middle, and the last. Each panel is cut to its
+# own phase (plus a tenth of its width either side) so that the shape fills it;
+# outside that range both lines are flat at zero.
+shown <- c(1, 4, ncol(lp$prob))
+margin <- 0.1 * (lp$win_hi - lp$win_lo)
+keep <- data.frame(phase = paste("Phase", shown),
+                   lo = lp$win_lo[shown] - margin[shown],
+                   hi = lp$win_hi[shown] + margin[shown])
+shape <- merge(shape, keep, by = "phase")
+shape <- shape[shape$year >= shape$lo & shape$year <= shape$hi, ]
+shape$phase <- factor(shape$phase, levels = paste("Phase", shown))
+
+# The band marking the years outside the study period has to be cut to each
+# panel as well, or it stretches every panel back to the whole period
+band <- data.frame()
+for (k in shown)
+{
+	lo <- keep$lo[keep$phase == paste("Phase", k)]
+	hi <- keep$hi[keep$phase == paste("Phase", k)]
+	if (lo < d$period_start)
+		band <- rbind(band, data.frame(phase = paste("Phase", k), xmin = lo, xmax = min(hi, d$period_start)))
+	if (hi > d$period_end)
+		band <- rbind(band, data.frame(phase = paste("Phase", k), xmin = max(lo, d$period_end), xmax = hi))
+}
+band$phase <- factor(band$phase, levels = paste("Phase", shown))
 p <- ggplot(shape, aes(x = year, y = density, colour = distribution)) +
-	geom_rect(data = data.frame(xmin = c(-Inf, d$period_end), xmax = c(d$period_start, Inf)),
-	          aes(xmin = xmin, xmax = xmax, ymin = -Inf, ymax = Inf, fill = "Outside the study period"),
-	          inherit.aes = FALSE) +
-	geom_step() +
-	scale_colour_manual(values = c("Exact, given the label" = "#780000", "Flat window, as fitted" = "grey50")) +
+	geom_rect(data = band, aes(xmin = xmin, xmax = xmax, ymin = -Inf, ymax = Inf,
+	                           fill = "Outside the study period"), inherit.aes = FALSE) +
+	geom_step(linewidth = 0.7) +
+	scale_colour_manual(values = c("True distribution" = "#780000",
+	                               "Flat window used by the model" = "grey50")) +
 	scale_fill_manual(values = c("Outside the study period" = "grey92")) +
-	facet_wrap(~phase, scales = "free_y", ncol = 1) +
-	labs(title = "Distribution of the true date of a find, given its phase label",
-	     subtitle = sprintf("Case 3, one dataset: overlap %.2f, assign_p %.2f", d$overlap, d$assign_p),
+	facet_wrap(~phase, scales = "free", ncol = 1) +
+	labs(title = "True dates against the flat window",
 	     x = "Year", y = "Probability per year", colour = NULL, fill = NULL) +
-	theme_classic() +
-	theme(legend.position = "top")
+	theme_classic(base_size = 11) +
+	theme(plot.title = element_text(size = 12, face = "bold"),
+	      legend.position = "bottom", strip.background = element_blank())
 ggsave(file.path(case.dir, "figures", "checks", "check_window_shape.png"), p,
-       width = 8, height = 1.2 + 1.3 * ncol(lp$prob), dpi = 300)
+       width = 7, height = 1.2 + 1.5 * length(shown), dpi = 300)
